@@ -1,1 +1,3 @@
-[ES example.zip](https://github.com/MarklyThomas/Secret-Repo/files/11456269/ES.example.zip)
+Here are templates that will help you get started with making your extra slot characters.
+[ES example.zip](https://github.com/MarklyThomas/Secret-Repo/files/11470278/ES.example.zip)
+
