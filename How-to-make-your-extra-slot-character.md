@@ -114,6 +114,70 @@ Depending on which character you chose, get their character_palette_(character) 
 After that, replace the (character) with your reserved slot name. Like the following:
 
 
+* **2: Naming the files for the ES character to work.**
+Next up, we need to set up the sprites to make our ES character sprites function properly.
+Let’s start with character_(sonic,tails or knuckles).json. We will use the sonic.json file for this tutorial.
+ 
+“That’s a lot of things, how do I change them all?”
+Its simple really, for visual code we use the search icon and we can find all cases of sonic and replace it with slot(number)
+
+You can do this on notepad to, simply  CTRL+H and do the same there
+Make sure to click on the highlighted icon to replace them all. After that, save the edit and change the name of character_(sonic,tails or knuckles).bmp with character_slot(number).bmp and the json file you did the edits with character_slot(number).json
+We will do it for super sonic next, do the same, replace any case of sonic and replace it with slot(number).
+ 
+It should be something like this, remember it must be your slot number and not 105 unless your ES character takes slot 105. 
+After that, replace the character_supersonic.json filename with character_superslot(number).json and character_supersonic .bmp with character_superslot(number).bmp.
+Now we got to character_sonic_snowboarding and replace any case of sonic with slot(number) and change the name of character_sonic_snowboarding.json with character_slot(number)_snowboarding.json and character_sonic_snowboarding.bmp with character_slot(number)_snowboarding.bmp
+Now we go to our hud_life_sprites.json file
+ 
+For this one, all you need to do is replace the name of the character your using with their slotnumber.
+ 
+Just like this.
+This next one is similarly easy. Now we go to hud_text_sprites.json and go here:
+ 
+Simply replace, blue, or orange, or red with slot(number).
+ 
+In the same file, go here and simply replace either the text that says sonic, or tails, or knuckles with slot(number), in this image, I changed the text that said sonic with slot105.
+
+The following ones needs you to go to your char.number file.
+
+
+
+
+
+
+
+* Peelout and dropdash sprites:
+Now we must go to our char(number) file and search peelout, make sure you find this line of code
+ 
+Once you do simply add the number of your slot on it or simply call it slot(number) instead of character_slot(number)
+Something like this
+ 
+Do the same thing for the dropdash too, just add character_slot(number) in character_slot%d_dropdash_%d or do it like in the image above.
+Now time to go to the json files. First we go to character_sonic_peelout.json and the we will replace the “sonic_peelout” with the name you chose to call your peelout string.
+In my case I do it like this.
+ 
+We do the same thing with the dropdash, replace “sonic_dropdash ” with how you named your keystring.
+ 
+
+* Monitors:
+Theres two ways we can add se this up for your ES character.
+Lets start with the first one.
+ 
+This is what the current function looks like.
+We now have to go to our monitors.json file and replace “monitor_icon_sonic” or “monitor_icon_tails” or “monitor_icon_knuckles” with monitor_icon_slot(number)
+If you want to add compability to Blue glasses eggman, change this to the following
+ 
+Make sure to add replace this
+ 
+    else if (type == 0x02 && Renderer.hasCustomSprite("eggman-lrz-blue-12") && System.getGlobalVariableValueByName("EggmanBlue.disableMonitorReplacement") != 1)
+    return "monitor_icon_eggman"
+
+And that will guarantee compatibility with the mod (make sure to put blue glasses eggman in a higher priority than any ES mod you have in your mod list)
+
+
+
+
 
 
 
