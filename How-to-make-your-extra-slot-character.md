@@ -117,13 +117,12 @@ After that, replace the (character) with your reserved slot name. Like the follo
 **2: Naming the files for the ES character to work.**
 Next up, we need to set up the sprites to make our ES character sprites function properly.
 Let’s start with character_(sonic,tails or knuckles).json. We will use the sonic.json file for this tutorial.
-https://media.discordapp.net/attachments/1104981939938668605/1108990450808922132/Screenshot_2023-05-18_164305.png?width=594&height=598
- 
+![](https://media.discordapp.net/attachments/1104981939938668605/1108990450808922132/Screenshot_2023-05-18_164305.png?width=594&height=598)
 “That’s a lot of things, how do I change them all?”
 Its simple really, for visual code we use the search icon and we can find all cases of sonic and replace it with slot(number)
 
 You can do this on notepad to, simply  CTRL+H and do the same there
-https://media.discordapp.net/attachments/1104981939938668605/1108990494207381524/Screenshot_2023-05-18_164853.png?width=344&height=111
+![](https://media.discordapp.net/attachments/1104981939938668605/1108990494207381524/Screenshot_2023-05-18_164853.png?width=344&height=111)
 Make sure to click on the highlighted icon to replace them all. After that, save the edit and change the name of character_(sonic,tails or knuckles).bmp with character_slot(number).bmp and the json file you did the edits with character_slot(number).json
 We will do it for super sonic next, do the same, replace any case of sonic and replace it with slot(number).
  
