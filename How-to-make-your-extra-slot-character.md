@@ -1,9 +1,11 @@
-**Introduction:**
+#**Introduction:**
+
 **What are extra slot characters?**
 
 There are character mods with custom movesets, sprites, HUD, and much more, that do not replace Sonic, Tails, or Knuckles.
 This is made easier with the help of the framework, with built-in functions and features and a detailed document that can help you have all the necessary functions for your characters.
-Important:
+
+#Important:
 * Make sure to download the framework here and in your mod list, the framework must be below the Extra Slot character.
 
 * https://sonic3air.boards.net/thread/28/esu-framework
@@ -16,7 +18,8 @@ Important:
 
 * Go to https://github.com/Cloudydude/ECSv8-Character-ID-Randomizer and make a fork of this repository.
 
-**Recommended tools **
+
+#**Recommended tools **
 > 1. Sonic 3 Animation editor
 > 1. https://files.gamebanana.com/tools/setup_3b4e2.exe
 > 1. Any software for sprites (recommend Graphics gale or asesprite or gimp)
@@ -28,10 +31,14 @@ Important:
 > 1. https://notepad-plus-plus.org/downloads/
 
 For visual code make sure you click on this icon to enter the marketplace
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1109705252535554122/Screenshot_2023-05-14_124155.png?width=58&height=58)
  
 Then type s3air and you will find the plugin needed for lemon scripting.
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1109705252241936524/Screenshot_2023-05-14_124838.png?width=408&height=303)
  
-**Part 1 : The basics.**
+#**Part 1 : The basics.**
 We will start with some basic things we need to do to set up or extra slot character.
 First make a folder, you can call it anything, in this tutorial, we will call it ES example.
  
@@ -112,28 +119,40 @@ Then put them all together in the sprites folder.
 Now go to sonic3air_game\doc\modding\palettes.
 Depending on which character you chose, get their character_palette_(character) and bluesphere_palette_(character) files. Then put them on the palletes folder.
 After that, replace the (character) with your reserved slot name. Like the following:
+![](https://media.discordapp.net/attachments/1104981939938668605/1109703201889976320/Screenshot_2023-05-20_224332.png?width=285&height=163)
 
-
-**2: Naming the files for the ES character to work.**
+#**2: Naming the files for the ES character to work.**
 Next up, we need to set up the sprites to make our ES character sprites function properly.
 Let’s start with character_(sonic,tails or knuckles).json. We will use the sonic.json file for this tutorial.
 ![](https://media.discordapp.net/attachments/1104981939938668605/1108990450808922132/Screenshot_2023-05-18_164305.png?width=594&height=598)
-“That’s a lot of things, how do I change them all?”
-Its simple really, for visual code we use the search icon and we can find all cases of sonic and replace it with slot(number)
+
+“That’s a lot of things, how do I change them all?” Its simple really, for visual code we use the search icon and we can find all cases of sonic and replace it with slot(number).
+
+Like here
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1109703705399402656/Screenshot_2023-05-20_224544.png?width=628&height=598)
 
 You can do this on notepad to, simply  CTRL+H and do the same there
+
 ![](https://media.discordapp.net/attachments/1104981939938668605/1108990494207381524/Screenshot_2023-05-18_164853.png?width=344&height=111)
+
 Make sure to click on the highlighted icon to replace them all. After that, save the edit and change the name of character_(sonic,tails or knuckles).bmp with character_slot(number).bmp and the json file you did the edits with character_slot(number).json
+
 We will do it for super sonic next, do the same, replace any case of sonic and replace it with slot(number).
- 
+
+ ![](https://media.discordapp.net/attachments/1104981939938668605/1108990536167211148/Screenshot_2023-05-18_165924.png?width=677&height=598)
+
 It should be something like this, remember it must be your slot number and not 105 unless your ES character takes slot 105. 
 After that, replace the character_supersonic.json filename with character_superslot(number).json and character_supersonic .bmp with character_superslot(number).bmp.
+
 Now we got to character_sonic_snowboarding and replace any case of sonic with slot(number) and change the name of character_sonic_snowboarding.json with character_slot(number)_snowboarding.json and character_sonic_snowboarding.bmp with character_slot(number)_snowboarding.bmp
+#Hud life sprites
 Now we go to our hud_life_sprites.json file
  
 For this one, all you need to do is replace the name of the character your using with their slotnumber.
  
 Just like this.
+#Hud text sprites
 This next one is similarly easy. Now we go to hud_text_sprites.json and go here:
  
 Simply replace, blue, or orange, or red with slot(number).
@@ -148,7 +167,7 @@ The following ones needs you to go to your char.number file.
 
 
 
-* Peelout and dropdash sprites:
+#* Peelout and dropdash sprites:
 Now we must go to our char(number) file and search peelout, make sure you find this line of code
  
 Once you do simply add the number of your slot on it or simply call it slot(number) instead of character_slot(number)
@@ -161,7 +180,7 @@ In my case I do it like this.
 We do the same thing with the dropdash, replace “sonic_dropdash ” with how you named your keystring.
  
 
-* Monitors:
+#* Monitors:
 Theres two ways we can add se this up for your ES character.
 Lets start with the first one.
  
