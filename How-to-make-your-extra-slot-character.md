@@ -204,20 +204,20 @@ Replace it with this instead
 
 Have this in text
 
-`	//@ Original function taken from sonic3air_dev/scripts/objects/basics/monitor.lemon`
-	`function u64 ExtraChar.getIconSpriteKey_char(number)(u8 type)`
-	`{`
-	    `if (type == 0x01)`
-	        `return "monitor_icon_slot(number)"`
-	    `else if (type == 0x02 && Renderer.hasCustomSprite("eggman-lrz-blue-12") && System.getGlobalVariableValueByName("EggmanBlue.disableMonitorReplacement") != 1)`
-	        `return "monitor_icon_eggman"`
-	    `else if (type == 0x04 && Template_Shoes)`
-	        `return "monitor_icon_Templateshoes"`
-	    `else`
-	        `return base.ExtraChar.getIconSpriteKey_char(number)(type)`
+``	//@ Original function taken from sonic3air_dev/scripts/objects/basics/monitor.lemon```
+	``function u64 ExtraChar.getIconSpriteKey_char(number)(u8 type)```
+	``{```
+	    ``if (type == 0x01)```
+	        ``return "monitor_icon_slot(number)"```
+	    ``else if (type == 0x02 && Renderer.hasCustomSprite("eggman-lrz-blue-12") && System.getGlobalVariableValueByName("EggmanBlue.disableMonitorReplacement") != 1)```
+	        ```return "monitor_icon_eggman"```
+	    ``else if (type == 0x04 && Template_Shoes)```
+	        ```return "monitor_icon_Templateshoes"```
+	    ``else```
+	        ```return base.ExtraChar.getIconSpriteKey_char(number)(type)```
 	
-	    `return 0x00`
-	`}`
+	    ``return 0x00```
+	``}```
 
 We now must go to our monitors.json file and replace “monitor_icon_sonic” or “monitor_icon_tails” or “monitor_icon_knuckles” with monitor_icon_slot(number)
 
