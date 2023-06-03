@@ -1,16 +1,14 @@
-##**Introduction:**
+#  Introduction:
 
-**What are extra slot characters?**
-
-There are character mods with custom movesets, sprites, HUD, and much more, that do not replace Sonic, Tails, or Knuckles.
+Extra slot characters are character mods with custom movesets, sprites, HUD, etc, that do not replace Sonic, Tails, or Knuckles.
 This is made easier with the help of the framework, with built-in functions and features and a detailed document that can help you have all the necessary functions for your characters.
-
-##Important:
+##  Important
 * Make sure to download the framework here and in your mod list, the framework must be below the Extra Slot character.
 
 * https://sonic3air.boards.net/thread/28/esu-framework
 
 * You may want to reserve your character slot if you want to share your extra slot character with the world, so that your slot has not already been chosen and/or conflicts with another reserved slot.
+
 * To add your characters' IDs to the registered list, you need to follow few simple steps:
 * Register on github.com if you haven't already. 
 
@@ -19,17 +17,18 @@ This is made easier with the help of the framework, with built-in functions and 
 * Go to https://github.com/Cloudydude/ECSv8-Character-ID-Randomizer and make a fork of this repository.
 
 
-##**Recommended tools **
-> 1. Sonic 3 Animation editor
-> 1. https://files.gamebanana.com/tools/setup_3b4e2.exe
-> 1. Any software for sprites (recommend Graphics gale or asesprite or gimp)
-> 1. https://www.gimp.org/downloads/
-> 1. [https://www.aseprite.org/#buy](https://www.aseprite.org/%23buy)
-> 1. https://graphicsgale.com/us/
-> 1. For coding use Visual studio or notepad++
-> 1. https://code.visualstudio.com/
-> 1. https://notepad-plus-plus.org/downloads/
-
+## Recommended tools 
+```
+Sonic 3 Animation editor (Instant download link)
+https://files.gamebanana.com/tools/setup_3b4e2.exe
+Any software for sprites (recommend Graphics gale or asesprite or gimp)
+https://www.gimp.org/downloads/
+[https://www.aseprite.org/#buy](https://www.aseprite.org/%23buy)
+https://graphicsgale.com/us/
+For coding use Visual studio or notepad++
+https://code.visualstudio.com/
+https://notepad-plus-plus.org/downloads/
+```
 For visual code make sure you click on this icon to enter the marketplace
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1109705252535554122/Screenshot_2023-05-14_124155.png?width=58&height=58)
@@ -38,25 +37,55 @@ Then type s3air and you will find the plugin needed for lemon scripting.
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1109705252241936524/Screenshot_2023-05-14_124838.png?width=408&height=303)
  
-##**Part 1 : The basics.**
+# Setting up our files.
 We will start with some basic things we need to do to set up or extra slot character.
+
 First make a folder, you can call it anything, in this tutorial, we will call it ES example.
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1114407558636118047/1.png?width=203&height=43)
  
 In this folder, we must make 3 more folders, and call them palettes, scripts and sprites.
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1114407558111821824/2.png?width=284&height=97)
  
+Next, we must go s3air-extra-character-slots-unlimited-main\scripts\charscripts to get your char(number) file and copy paste it in your charscripts file.
+If you want your character to be based of Tails or Knuckles or want to give Sonic a partner replaces CHARS_SONIC_ALONE in your ExtraChar.startup_charnumber() function void with the these:
+
+```
+CHARS_TAILS_ALONE
+CHARS_SONIC_AND_TAILS
+CHARS_KNUCKLES_ALONE
+```
+For this tutorial however, we will stick with CHARS_SONIC_ALONE
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1114407557826617407/Screenshot_2023-05-15_105632.png?width=427&height=99)
+
 Next, we must have a mod.json file. Have this file and use it in your folder:
+
 https://cdn.discordapp.com/attachments/1104981939938668605/1107371230710988951/mod.json
+
+Now you must add the following main file in your scripts folder.
+
+
+[https://cdn.discordapp.com/attachments/1104981939938668605/11144144434728878]
+
+After that, make a folder in the scripts folder called charscripts.
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1114407558405439649/Screenshot_2023-05-15_103715.png?width=156&height=78)
 
 Next we need to set up sprites for our characters and a spritesheet. If you already have a character in mind and all the sprites needed ready, you can skip this part.
 Go to sonic3air_game\doc\modding\sprites in your zip file of sonic 3 air.
 Then get the following files that will be used for this tutorial.
+```
 * hud_life_sprites.json
 * hud_life_sprites.png
 * hud_text_sprites.json
 * monitors.bmp
 * monitors.json
 * result_nameplate.json
+```
 If your Es character is based on Sonic, get the following files:
+```
 * signpost_sonic.bmp
 * bluesphere_sonic.bmp
 * bluesphere_sonic.json
@@ -83,8 +112,9 @@ If your Es character is based on Sonic, get the following files:
 * character_sonic_ending.bmp
 * endpose_supersonic.json
 * endpose_supersonic.bmp
-
+```
 If your Es character is based on Tails, get the following files instead:
+```
 * character_tails.bmp
 * character_tails.json
 * character_tails_continue.bmp
@@ -100,7 +130,9 @@ If your Es character is based on Tails, get the following files instead:
 * continue_icon_tails_wait.bmp
 * continue_icon_tails_wait.json
 * signpost_tails.bmp
+```
 If your Es character is based on Knuckles, get the following files instead:
+```
 * continue_icon_knuckles_wait.json
 * continue_icon_knuckles_wait.bmp
 * character_knuckles_continue.json
@@ -114,6 +146,7 @@ If your Es character is based on Knuckles, get the following files instead:
 * signpost_knuckles.bmp
 * endpose_knuckles.json
 * endpose_knuckles.bmp
+```
 We will deal with the cutscene sprites for Knuckles soon.
 Then put them all together in the sprites folder.
 Now go to sonic3air_game\doc\modding\palettes.
@@ -121,45 +154,59 @@ Depending on which character you chose, get their character_palette_(character) 
 After that, replace the (character) with your reserved slot name. Like the following:
 ![](https://media.discordapp.net/attachments/1104981939938668605/1109703201889976320/Screenshot_2023-05-20_224332.png?width=285&height=163)
 
-##**2: Naming the files for the ES character to work.**
+# Part 2: Naming the files for the ES character to work.**
+
+## character_slot(number) and character_superslot(number)
 Next up, we need to set up the sprites to make our ES character sprites function properly.
+
 Let’s start with character_(sonic,tails or knuckles).json. We will use the sonic.json file for this tutorial.
 ![](https://media.discordapp.net/attachments/1104981939938668605/1108990450808922132/Screenshot_2023-05-18_164305.png?width=594&height=598)
 
-“That’s a lot of things, how do I change them all?” Its simple really, for visual code we use the search icon and we can find all cases of sonic and replace it with slot(number).
+“That’s a lot of things, how do I change them all?”
+
+For visual code we use the search icon and we can find all cases of sonic and replace it with slot(number).
 
 Like here
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1109703705399402656/Screenshot_2023-05-20_224544.png?width=628&height=598)
 
-You can do this on notepad to, simply  CTRL+H and do the same there
-
 ![](https://media.discordapp.net/attachments/1104981939938668605/1108990494207381524/Screenshot_2023-05-18_164853.png?width=344&height=111)
 
 Make sure to click on the highlighted icon to replace them all. After that, save the edit and change the name of character_(sonic,tails or knuckles).bmp with character_slot(number).bmp and the json file you did the edits with character_slot(number).json
 
+This one is for sonic only:
 We will do it for super sonic next, do the same, replace any case of sonic and replace it with slot(number).
 
  ![](https://media.discordapp.net/attachments/1104981939938668605/1108990536167211148/Screenshot_2023-05-18_165924.png?width=677&height=598)
 
 It should be something like this, remember it must be your slot number and not 105 unless your ES character takes slot 105. 
 After that, replace the character_supersonic.json filename with character_superslot(number).json and character_supersonic .bmp with character_superslot(number).bmp.
+## character_slot(number)_snowboarding 
+
+This is also for Sonic only:
 
 Now we got to character_sonic_snowboarding and replace any case of sonic with slot(number) and change the name of character_sonic_snowboarding.json with character_slot(number)_snowboarding.json and character_sonic_snowboarding.bmp with character_slot(number)_snowboarding.bmp
-##Hud life sprites
+
+## Hud life sprites
 Now we go to our hud_life_sprites.json file and the inside of the file should be like this.
  
 ![](https://media.discordapp.net/attachments/1104981939938668605/1108990592333119599/Screenshot_2023-05-18_172328.png?width=819&height=135)
 
 For this one, all you need to do is replace the name of the character your using with their slotnumber.
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1108990642551521392/Screenshot_2023-05-18_172454.png?width=906&height=127)
- 
 Just like this.
 
-
-##Hud text sprites
-This next one is similarly easy. Now we go to hud_text_sprites.json and scroll down until you find this
+![](https://media.discordapp.net/attachments/1104981939938668605/1108990642551521392/Screenshot_2023-05-18_172454.png?width=906&height=127)
+ 
+Now clear your json file and make sure it looks like this
+```json
+{
+	// Character icon for lives
+	"hud_lives_icon_slot105":    { "File": "hud_life_sprites.png", "Rect": "0,16,48,16" }
+}
+```
+## Hud_text_sprites.json
+Now we go to hud_text_sprites.json and scroll down until you find this
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1108990700319674368/Screenshot_2023-05-18_174828.png?width=889&height=362)
  
@@ -170,10 +217,22 @@ In the same file, go here and simply replace either the text that says continue_
 
 ![](https://discord.com/channels/894047188689227857/1104981939938668605)
 
-The following ones needs you to go to your char.number file.
+Clear the rest of your hud_text_sprites.json and make sure its organized like this
+```json
+{
+	// HUD texts
+	"hud_bonus_icon_slot105":   { "File": "hud_text_sprites.png", "Rect":  "0,61,12,19" },
+
+	// Continue icons
+	"continue_icon_slot105":    { "File": "hud_text_sprites.png", "Rect": "0,82,20,24",  "Center": "12,24" }
+}
+```
 
 
-##* Peelout and dropdash sprites:
+
+## Peelout and dropdash sprites:
+The following ones needs you to go to your char.(number) file.
+
 Now we must go to our char(number) file and search peelout, make sure you find this line of code
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1108990825305743430/Screenshot_2023-05-18_220754.png?width=1240&height=273)
@@ -194,17 +253,18 @@ We do the same thing with the dropdash, replace “sonic_dropdash ” with how y
  
 ![](https://discord.com/channels/894047188689227857/1104981939938668605)
 
-Monitors:
+## Monitors:
+
 There is an easy way we can add set this up for your ES character.
  
 This is what the current function looks like.
-
 
 Replace it with this instead
 
 Have this in text
 
 ``	//@ Original function taken from sonic3air_dev/scripts/objects/basics/monitor.lemon``
+```jsx
 	``function u64 ExtraChar.getIconSpriteKey_char(number)(u8 type)``
 	``{``
 	    ``if (type == 0x01)``
@@ -218,7 +278,7 @@ Have this in text
 	
 	    ``return 0x00``
 	``}``
-
+```
 We now must go to our monitors.json file and replace “monitor_icon_sonic” or “monitor_icon_tails” or “monitor_icon_knuckles” with monitor_icon_slot(number)
 
     else if (type == 0x02 && Renderer.hasCustomSprite("eggman-lrz-blue-12") && System.getGlobalVariableValueByName("EggmanBlue.disableMonitorReplacement") != 1)
@@ -230,20 +290,13 @@ The mod.json provided to you in this tutorial comes pre-installed with the thing
 
 
 
-
-
- 
-This is how a normal mod.json file looks like. And this is how we will add our settings. We add a , after the second bracket that contains the “metadata” and we type “Settings”:. After that place the brackets  { and}
+This is how a normal mod.json file looks like. And this is how we will add our settings. We add a , after the second bracket that contains the “metadata” and we type “Settings”:. After that place the blocks {}
  
 Just like in this image.
 
 
 
-
-
-
-
-In the brackets we do the same but with []
+In the blocks we do the same but with [], also known as arrays.
  
 Next up, we add the following inside our second settings brackets.
  
@@ -256,3 +309,39 @@ global bool Slot(number)_Speed_Shoes or Template_Speed_Shoes if you are me.
 
  
 Like this. Above ExtraChar.startup_char(number)()
+
+Default value is the number that automatically sets the option chosen in the mod settings. This is determined by “options”. 
+
+Category is utilized to organize a categorize your options in the mod settings. You can make multiple and call them however you like. 
+Options is how we can set up our speedshoes, they can also be used to let other people playing your mod choose if they want to have the speedshoes or not.  
+
+Here is how we are going to set our options
+ 
+We will set up how blocks and put the number 0 and 1.
+
+With 0, write “0”: and make another “” which can be named what you want. I will call it “Unique”. After that, put a coma (,) after the orange ““ so that “1” can work.
+
+Next up we go with the “1”. Just like with 0, write “1”: then make another “” which you can call anything but I will call “Default”. Don’t put a coma after the second “” .
+
+We can add more numbers other than 0 and 1, with the same method of how to add it, only the last number in the options should not have a coma (,) just like how 1 doesn’t have it in the image.
+
+Finally, remember the global bool from our variable from earlier, time to use it now.
+
+In our char(number).lemon we go to function u64 ExtraChar.getIconSpriteKey_char(number)(u8 type) after the eggman monitor we write the following:
+    else if (type == 0x04 && Yourvariable == 0)
+        return "monitor_icon_slot(num)shoes”
+
+
+Then we go back to our monitors.json file and replace "monitor_icon_speedshoes" with “monitor_icon_Templateshoes”
+
+And lastly, add the following:
+    else
+        return base.ExtraChar.getIconSpriteKey_char105(type)
+
+    return 0x00
+ 
+Just like in this image, of course, the “template” chosen throughout this section my choice, you should call them based on how you call them in the tutorial.
+
+And now you have your custom monitors ready!
+
+
