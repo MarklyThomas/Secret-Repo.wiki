@@ -181,6 +181,10 @@ We will do it for super sonic next, do the same, replace any case of sonic and r
 
 It should be something like this, remember it must be your slot number and not 105 unless your ES character takes slot 105. 
 After that, replace the character_supersonic.json filename with character_superslot(number).json and character_supersonic .bmp with character_superslot(number).bmp.
+
+## Signpost
+TBA
+
 ## character_slot(number)_snowboarding 
 
 This is also for Sonic only:
@@ -281,32 +285,53 @@ Have this in text
 ```
 We now must go to our monitors.json file and replace “monitor_icon_sonic” or “monitor_icon_tails” or “monitor_icon_knuckles” with monitor_icon_slot(number)
 
+``` jsx
     else if (type == 0x02 && Renderer.hasCustomSprite("eggman-lrz-blue-12") && System.getGlobalVariableValueByName("EggmanBlue.disableMonitorReplacement") != 1)
     return "monitor_icon_eggman"
-
+```
 This allows compability with Blue glasses eggman, but make sure the Robotnik monitor in your monitors.json is still called “monitor_icon_robotnik” and make sure to put blue glasses eggman in a higher priority than any ES mod you have in your mod list.
+
 Now for the custom speedshoes option.
+
 The mod.json provided to you in this tutorial comes pre-installed with the things needed to set up your custom speedshoes monitor. But if you want to add it manually consider the following
 
-
+![](https://media.discordapp.net/attachments/1104981939938668605/1114418556378026014/Screenshot_2023-06-02_230116.jpg?width=643&height=598)
 
 This is how a normal mod.json file looks like. And this is how we will add our settings. We add a , after the second bracket that contains the “metadata” and we type “Settings”:. After that place the blocks {}
  
+![](https://media.discordapp.net/attachments/1104981939938668605/1114299603236442233/Screenshot_2023-05-19_102047.png?width=618&height=348)
+
+
 Just like in this image.
 
 
 
 In the blocks we do the same but with [], also known as arrays.
  
-Next up, we add the following inside our second settings brackets.
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1114419152703209482/Imagen2.png?width=595&height=427)
+
+Next up, we add the following inside our second settings blocks.
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1114418556378026014/Screenshot_2023-06-02_230116.jpg?width=643&height=598)
+
+Very important to ´put the coma in every line after the orange “” for InternalName, DisplayName, Variable, Defaultvalue, category and the numbers in the options except the last number, such as the 1 in this image.
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1114303265857880115/Screenshot_2023-06-02_151933.jpg?width=730&height=456)
  
 Internal name, you can name it how you want but we will call it here "Unique Template speed shoes"
+![](https://media.discordapp.net/attachments/1104981939938668605/1114420661016858644/Imagen3.jpg?width=440&height=29)
+
 Display name is how the option will be named when you go see it in the options. So if I call my display name “Speed Shoes Icon” It will show up there.
  
-Variable is the most important one. I recommend calling the variable Slot(number)_Speed_Shoes or in my case Template_Speed_Shoes.
-Now go to the beginning of your char(number).lemon file and put 
-global bool Slot(number)_Speed_Shoes or Template_Speed_Shoes if you are me.
+![](https://media.discordapp.net/attachments/1104981939938668605/1114299602959597668/Screenshot_2023-05-19_105846.png?width=1440&height=253)
 
+Variable is the most important one. I recommend calling the variable Slot(number)_Speed_Shoes or in my case Template_Speed_Shoes.
+
+
+Now go to the beginning of your char(number).lemon file and put  global bool Slot(number)_Speed_Shoes or Template_Speed_Shoes if you are me.
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1114299602414358588/Screenshot_2023-05-19_111506.png?width=584&height=114)
  
 Like this. Above ExtraChar.startup_char(number)()
 
@@ -316,6 +341,8 @@ Category is utilized to organize a categorize your options in the mod settings. 
 Options is how we can set up our speedshoes, they can also be used to let other people playing your mod choose if they want to have the speedshoes or not.  
 
 Here is how we are going to set our options
+![](https://media.discordapp.net/attachments/1104981939938668605/1114299377247338618/Screenshot_2023-06-02_145939.jpg?width=274&height=132)
+
  
 We will set up how blocks and put the number 0 and 1.
 
@@ -326,11 +353,11 @@ Next up we go with the “1”. Just like with 0, write “1”: then make anoth
 We can add more numbers other than 0 and 1, with the same method of how to add it, only the last number in the options should not have a coma (,) just like how 1 doesn’t have it in the image.
 
 Finally, remember the global bool from our variable from earlier, time to use it now.
-
+```jsx
 In our char(number).lemon we go to function u64 ExtraChar.getIconSpriteKey_char(number)(u8 type) after the eggman monitor we write the following:
     else if (type == 0x04 && Yourvariable == 0)
         return "monitor_icon_slot(num)shoes”
-
+```
 
 Then we go back to our monitors.json file and replace "monitor_icon_speedshoes" with “monitor_icon_Templateshoes”
 
@@ -339,9 +366,13 @@ And lastly, add the following:
         return base.ExtraChar.getIconSpriteKey_char105(type)
 
     return 0x00
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1114299602179457074/Screenshot_2023-05-19_131942.png?width=1379&height=234)
  
 Just like in this image, of course, the “template” chosen throughout this section my choice, you should call them based on how you call them in the tutorial.
 
 And now you have your custom monitors ready!
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1114422025931464714/Screenshot_2023-05-13_210222.png?width=405&height=163)
 
 
