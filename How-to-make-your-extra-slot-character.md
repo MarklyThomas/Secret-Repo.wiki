@@ -30,10 +30,13 @@ https://code.visualstudio.com/
 https://notepad-plus-plus.org/downloads/
 ```
 ## Resources
+```
 Empty .lemon file
+[https://cdn.discordapp.com/attachments/1104981939938668605/11147791163659469](https://cdn.discordapp.com/attachments/1104981939938668605/1114779116365946961/file.lemon)
 
 Empty.json file
-
+[https://cdn.discordapp.com/attachments/1104981939938668605/111506622010283](https://cdn.discordapp.com/attachments/1104981939938668605/1115066220102832178/file.json)
+```
 
 
 For visual code make sure you click on this icon to enter the marketplace
