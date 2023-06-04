@@ -29,6 +29,13 @@ For coding use Visual studio or notepad++
 https://code.visualstudio.com/
 https://notepad-plus-plus.org/downloads/
 ```
+## Resources
+Empty .lemon file
+
+Empty.json file
+
+
+
 For visual code make sure you click on this icon to enter the marketplace
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1109705252535554122/Screenshot_2023-05-14_124155.png?width=58&height=58)
@@ -39,6 +46,7 @@ Then type s3air and you will find the plugin needed for lemon scripting.
  
 # Setting up our files.
 We will start with some basic things we need to do to set up or extra slot character.
+
 
 First make a folder, you can call it anything, in this tutorial, we will call it ES example.
 
@@ -61,11 +69,13 @@ For this tutorial however, we will stick with CHARS_SONIC_ALONE
 ![](https://media.discordapp.net/attachments/1104981939938668605/1114407557826617407/Screenshot_2023-05-15_105632.png?width=427&height=99)
 
 Next, we must have a mod.json file. Have this file and use it in your folder:
+This one doesnt have any options:
+https://cdn.discordapp.com/attachments/1104981939938668605/1114779172993245184/mod.json
 
+This one does however:
 https://cdn.discordapp.com/attachments/1104981939938668605/1107371230710988951/mod.json
 
 Now you must add the following main file in your scripts folder.
-
 
 [https://cdn.discordapp.com/attachments/1104981939938668605/11144144434728878]
 
@@ -73,7 +83,50 @@ After that, make a folder in the scripts folder called charscripts.
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1114407558405439649/Screenshot_2023-05-15_103715.png?width=156&height=78)
 
+Next use download and open this lemon file to set up your character in the data select
+
+[https://cdn.discordapp.com/attachments/1104981939938668605/11077163379812](https://cdn.discordapp.com/attachments/1104981939938668605/11077163379812)
+
+In here you Will see the following name
+``` jsx
+function string ExtraChar.getCharacterName(u8 xtrachar)
+{
+    if (xtrachar == 105)
+        return "ES template"
+    return base.ExtraChar.getCharacterName(xtrachar)
+}
+```
+Replace the number 105 in the xtrachar == file line with the number you chose and “ES template” with the name of your ES character, make sure to not make your name very long and to not remove the ”” that contains the name.
+
+For example, if i  made a ES mod based on Mecha Sonic MK.II and he has slot 163, i would set up my file like this:
+``` jsx
+function string ExtraChar.getCharacterName(u8 xtrachar)
+{
+    if (xtrachar == 163)
+        return "Mecha Sonic"
+    return base.ExtraChar.getCharacterName(xtrachar)
+}
+```
+Again, its important to not make the name very long. After that put the file in your charscripts folder
+
+Now lets get a .json file and call it dataSel_105.json
+
+
+
+
+
+Then, set up the json file like this
+ 
+Make sure your sprite key for the data/ act select sprite is called dataSel_Slot(num) and the one to set the life icons should be called dataSel_lifeContinue_Slot(num).
+IMPORTANT: Your data select sprites should be png. Otherwise when you go see your sprite in the data select, it can look like this.
+
+
+
+
+Then, set up the json file like this
+
 Next we need to set up sprites for our characters and a spritesheet. If you already have a character in mind and all the sprites needed ready, you can skip this part.
+
 Go to sonic3air_game\doc\modding\sprites in your zip file of sonic 3 air.
 Then get the following files that will be used for this tutorial.
 ```
@@ -99,9 +152,6 @@ If your Es character is based on Sonic, get the following files:
 * character_supersonic.bmp
 * character_supersonic.json
 * continue_icon_sonic_wait.bmp
-* character_sonic_ending.json
-* character_sonic_ending.bmp
-* continue_icon_sonic_wait.bmp
 * continue_icon_sonic_wait.json
 * endpose_sonic.bmp
 * endpose_sonic.json
@@ -123,8 +173,6 @@ If your Es character is based on Tails, get the following files instead:
 * character_tails_ending.json
 * character_tails_tails.bmp
 * character_tails_tails.json
-* character_tails_tails_ending.bmp
-* character_tails_tails_ending.json
 * continue_icon_tails_tails_wait.bmp
 * continue_icon_tails_tails_wait.json
 * continue_icon_tails_wait.bmp
@@ -154,7 +202,7 @@ Depending on which character you chose, get their character_palette_(character) 
 After that, replace the (character) with your reserved slot name. Like the following:
 ![](https://media.discordapp.net/attachments/1104981939938668605/1109703201889976320/Screenshot_2023-05-20_224332.png?width=285&height=163)
 
-# Part 2: Naming the files for the ES character to work.**
+# Naming the files for the ES character to work.**
 
 ## character_slot(number) and character_superslot(number)
 Next up, we need to set up the sprites to make our ES character sprites function properly.
@@ -183,7 +231,14 @@ It should be something like this, remember it must be your slot number and not 1
 After that, replace the character_supersonic.json filename with character_superslot(number).json and character_supersonic .bmp with character_superslot(number).bmp.
 
 ## Signpost
-TBA
+Here is how you set our signpost. Replace the chracter name in "signpost_(character)" of the character you choose and replace character with slot(number)_0x0Y. Replace the Y with 0, 1 or 2 if your character is based on Sonic, Tails or Knuckles respectively.
+Then clear your the rest of the file and make it look like this:
+```json
+{
+	"signpost_slot(number)_0x0Y": { "File": ".bmp", "Rect": "0,0,48,32", "Center": "24,16" }
+
+}
+```
 
 ## character_slot(number)_snowboarding 
 
@@ -191,7 +246,7 @@ This is also for Sonic only:
 
 Now we got to character_sonic_snowboarding and replace any case of sonic with slot(number) and change the name of character_sonic_snowboarding.json with character_slot(number)_snowboarding.json and character_sonic_snowboarding.bmp with character_slot(number)_snowboarding.bmp
 
-## Hud life sprites
+## Hud sprites
 Now we go to our hud_life_sprites.json file and the inside of the file should be like this.
  
 ![](https://media.discordapp.net/attachments/1104981939938668605/1108990592333119599/Screenshot_2023-05-18_172328.png?width=819&height=135)
@@ -209,7 +264,7 @@ Now clear your json file and make sure it looks like this
 	"hud_lives_icon_slot105":    { "File": "hud_life_sprites.png", "Rect": "0,16,48,16" }
 }
 ```
-## Hud_text_sprites.json
+
 Now we go to hud_text_sprites.json and scroll down until you find this
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1108990700319674368/Screenshot_2023-05-18_174828.png?width=889&height=362)
