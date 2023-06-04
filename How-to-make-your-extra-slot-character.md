@@ -235,7 +235,8 @@ Here is how you set our signpost. Replace the chracter name in "signpost_(charac
 Then clear your the rest of the file and make it look like this:
 ```json
 {
-	"signpost_slot(number)_0x0Y": { "File": ".bmp", "Rect": "0,0,48,32", "Center": "24,16" }
+//the "file" doesnt need to be signpost_sonic.bmp, but the file is used as an example.
+	"signpost_slot(number)_0x0Y": { "File": "signpost_sonic.bmp", "Rect": "0,0,48,32", "Center": "24,16" }
 
 }
 ```
