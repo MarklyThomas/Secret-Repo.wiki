@@ -9,7 +9,7 @@ This is made easier with the help of the framework, with built-in functions and 
 
 * You may want to reserve your character slot if you want to share your extra slot character with the world, so that your slot has not already been chosen and/or conflicts with another reserved slot.
 
-* To add your characters' IDs to the registered list, you need to follow few simple steps:
+* To add your characters' IDs to the registered list, you need to follow a few simple steps:
 * Register on github.com if you haven't already. 
 
 * Go to https://randomizer.extra-character-slots.com/ and generate any ID.
@@ -21,12 +21,12 @@ This is made easier with the help of the framework, with built-in functions and 
 ```
 Sonic 3 Animation editor (Instant download link)
 https://files.gamebanana.com/tools/setup_3b4e2.exe
-Any software for sprites (recommend Graphics gale or asesprite or gimp)
+Any software for sprites (recommend Graphics Gale or Asesprite or Gimp)
 https://www.gimp.org/downloads/
 [https://www.aseprite.org/#buy](https://www.aseprite.org/%23buy)
 https://graphicsgale.com/us/
-For coding use Visual studio or notepad++
-https://code.visualstudio.com/
+For coding use Visual Studio Code or Notepad++
+https://code.visualstudio.com/Download
 https://notepad-plus-plus.org/downloads/
 ```
 ## Resources
@@ -39,7 +39,7 @@ Empty.json file
 ```
 
 
-For visual code make sure you click on this icon to enter the marketplace
+For Visual Studio Code, make sure you click on this icon to enter the marketplace
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1109705252535554122/Screenshot_2023-05-14_124155.png?width=58&height=58)
  
@@ -51,7 +51,7 @@ Then type s3air and you will find the plugin needed for lemon scripting.
 We will start with some basic things we need to do to set up or extra slot character.
 
 
-First make a folder, you can call it anything, in this tutorial, we will call it ES example.
+First, make a folder, you can call it anything, in this tutorial, we will call it ES example.
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1114407558636118047/1.png?width=203&height=43)
  
@@ -59,23 +59,23 @@ In this folder, we must make 3 more folders, and call them palettes, scripts and
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1114407558111821824/2.png?width=284&height=97)
  
-Next, we must go s3air-extra-character-slots-unlimited-main\scripts\charscripts to get your char(number) file and copy paste it in your charscripts file.
-If you want your character to be based of Tails or Knuckles or want to give Sonic a partner replaces CHARS_SONIC_ALONE in your ExtraChar.startup_charnumber() function void with the these:
+Next, we must go to s3air-extra-character-slots-unlimited-main\scripts\charscripts to get your char(number) file and copy and paste it into your charscripts file.
+If you want your character to be based on Tails or Knuckles or want to give Sonic a partner replaces CHARS_SONIC_ALONE in your ExtraChar.startup_charnumber() function void with these:
 
 ```
 CHARS_TAILS_ALONE
 CHARS_SONIC_AND_TAILS
 CHARS_KNUCKLES_ALONE
 ```
-For this tutorial however, we will stick with CHARS_SONIC_ALONE
+For this tutorial, however, we will stick with CHARS_SONIC_ALONE
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1114407557826617407/Screenshot_2023-05-15_105632.png?width=427&height=99)
 
 Next, we must have a mod.json file. Have this file and use it in your folder:
-This one doesnt have any options:
+This one doesn't have any options:
 https://cdn.discordapp.com/attachments/1104981939938668605/1114779172993245184/mod.json
 
-This one does however:
+This one does, however:
 https://cdn.discordapp.com/attachments/1104981939938668605/1107371230710988951/mod.json
 
 Now you must add the following main file in your scripts folder.
@@ -86,11 +86,11 @@ After that, make a folder in the scripts folder called charscripts.
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1114407558405439649/Screenshot_2023-05-15_103715.png?width=156&height=78)
 
-Next use download and open this lemon file to set up your character in the data select
+Next, use download and open this lemon file to set up your character in the data select
 
 [https://cdn.discordapp.com/attachments/1104981939938668605/11077163379812](https://cdn.discordapp.com/attachments/1104981939938668605/11077163379812)
 
-In here you Will see the following name
+Here you will see the following name
 ``` jsx
 function string ExtraChar.getCharacterName(u8 xtrachar)
 {
@@ -101,7 +101,7 @@ function string ExtraChar.getCharacterName(u8 xtrachar)
 ```
 Replace the number 105 in the xtrachar == file line with the number you chose and “ES template” with the name of your ES character, make sure to not make your name very long and to not remove the ”” that contains the name.
 
-For example, if i  made a ES mod based on Mecha Sonic MK.II and he has slot 163, i would set up my file like this:
+For example, if I made an ES mod based on Mecha Sonic MK.II and he has slot 163, I would set up my file like this:
 ``` jsx
 function string ExtraChar.getCharacterName(u8 xtrachar)
 {
@@ -110,9 +110,9 @@ function string ExtraChar.getCharacterName(u8 xtrachar)
     return base.ExtraChar.getCharacterName(xtrachar)
 }
 ```
-Again, its important to not make the name very long. After that put the file in your charscripts folder
+Again, it's important to not make the name very long. After that put the file in your charscripts folder
 
-Now lets get a .json file and call it dataSel_105.json
+Now let's get a .json file and call it dataSel_105.json
 
 
 
@@ -121,16 +121,16 @@ Now lets get a .json file and call it dataSel_105.json
 Then, set up the json file like this
  
 Make sure your sprite key for the data/ act select sprite is called dataSel_Slot(num) and the one to set the life icons should be called dataSel_lifeContinue_Slot(num).
-IMPORTANT: Your data select sprites should be png. Otherwise when you go see your sprite in the data select, it can look like this.
+IMPORTANT: Your data select sprites should be png. Otherwise, when you go see your sprite in the data select, it can look like this.
 
 
 
 
 Then, set up the json file like this
 
-Next we need to set up sprites for our characters and a spritesheet. If you already have a character in mind and all the sprites needed ready, you can skip this part.
+Next, we need to set up sprites for our characters and a sprite sheet. If you already have a character in mind and all the sprites needed are ready, you can skip this part.
 
-Go to sonic3air_game\doc\modding\sprites in your zip file of sonic 3 air.
+Go to sonic3air_game\doc\modding\sprites in your zip file of Sonic 3 air.
 Then get the following files that will be used for this tutorial.
 ```
 * hud_life_sprites.json
@@ -201,7 +201,7 @@ If your Es character is based on Knuckles, get the following files instead:
 We will deal with the cutscene sprites for Knuckles soon.
 Then put them all together in the sprites folder.
 Now go to sonic3air_game\doc\modding\palettes.
-Depending on which character you chose, get their character_palette_(character) and bluesphere_palette_(character) files. Then put them on the palletes folder.
+Depending on which character you chose, get their character_palette_(character) and bluesphere_palette_(character) files. Then put them in the palettes folder.
 After that, replace the (character) with your reserved slot name. Like the following:
 ![](https://media.discordapp.net/attachments/1104981939938668605/1109703201889976320/Screenshot_2023-05-20_224332.png?width=285&height=163)
 
@@ -210,12 +210,12 @@ After that, replace the (character) with your reserved slot name. Like the follo
 ## character_slot(number) and character_superslot(number)
 Next up, we need to set up the sprites to make our ES character sprites function properly.
 
-Let’s start with character_(sonic,tails or knuckles).json. We will use the sonic.json file for this tutorial.
+Let’s start with character_(sonic, tails or knuckles).json. We will use the sonic.json file for this tutorial.
 ![](https://media.discordapp.net/attachments/1104981939938668605/1108990450808922132/Screenshot_2023-05-18_164305.png?width=594&height=598)
 
 “That’s a lot of things, how do I change them all?”
 
-For visual code we use the search icon and we can find all cases of sonic and replace it with slot(number).
+For visual code we use the search icon and we can find all cases of Sonic and replace it with slot(number).
 
 Like here
 
@@ -225,8 +225,8 @@ Like here
 
 Make sure to click on the highlighted icon to replace them all. After that, save the edit and change the name of character_(sonic,tails or knuckles).bmp with character_slot(number).bmp and the json file you did the edits with character_slot(number).json
 
-This one is for sonic only:
-We will do it for super sonic next, do the same, replace any case of sonic and replace it with slot(number).
+This one is for Sonic only:
+We will do it for Super Sonic next, do the same, replace any case of Sonic and replace it with slot(number).
 
  ![](https://media.discordapp.net/attachments/1104981939938668605/1108990536167211148/Screenshot_2023-05-18_165924.png?width=677&height=598)
 
@@ -234,11 +234,11 @@ It should be something like this, remember it must be your slot number and not 1
 After that, replace the character_supersonic.json filename with character_superslot(number).json and character_supersonic .bmp with character_superslot(number).bmp.
 
 ## Signpost
-Here is how you set our signpost. Replace the chracter name in "signpost_(character)" of the character you choose and replace character with slot(number)_0x0Y. Replace the Y with 0, 1 or 2 if your character is based on Sonic, Tails or Knuckles respectively.
-Then clear your the rest of the file and make it look like this:
+Here is how you set our signpost. Replace the character name in "signpost_(character)" of the character you choose and replace the character with slot(number)_0x0Y. Replace the Y with 0, 1 or 2 if your character is based on Sonic, Tails or Knuckles respectively.
+Then clear the rest of your file and make it look like this:
 ```json
 {
-//the "file" doesnt need to be signpost_sonic.bmp, but the file is used as an example.
+//the "file" doesn't need to be signpost_sonic.bmp, but the file is used as an example.
 	"signpost_slot(number)_0x0Y": { "File": "signpost_sonic.bmp", "Rect": "0,0,48,32", "Center": "24,16" }
 
 }
@@ -248,14 +248,14 @@ Then clear your the rest of the file and make it look like this:
 
 This is also for Sonic only:
 
-Now we got to character_sonic_snowboarding and replace any case of sonic with slot(number) and change the name of character_sonic_snowboarding.json with character_slot(number)_snowboarding.json and character_sonic_snowboarding.bmp with character_slot(number)_snowboarding.bmp
+Now we got to character_sonic_snowboarding and replace any case of Sonic with slot(number) and change the name of character_sonic_snowboarding.json with character_slot(number)_snowboarding.json and character_sonic_snowboarding.bmp with character_slot(number)_snowboarding.bmp
 
 ## Hud sprites
 Now we go to our hud_life_sprites.json file and the inside of the file should be like this.
  
 ![](https://media.discordapp.net/attachments/1104981939938668605/1108990592333119599/Screenshot_2023-05-18_172328.png?width=819&height=135)
 
-For this one, all you need to do is replace the name of the character your using with their slotnumber.
+For this one, all you need to do is replace the name of the character you're using with their slotnumber.
 
 Just like this.
 
@@ -273,14 +273,14 @@ Now we go to hud_text_sprites.json and scroll down until you find this
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1108990700319674368/Screenshot_2023-05-18_174828.png?width=889&height=362)
  
-Simply replace, blue, or orange, or red with slot(number).
+Simply replace, blue, orange, or red with slot(number).
 
  
 In the same file, go here and simply replace either the text that says continue_icon_(sonic, or tails, or knuckles) with slot(number), in this image, I changed the text that said sonic with slot105.
 
 ![](https://discord.com/channels/894047188689227857/1104981939938668605)
 
-Clear the rest of your hud_text_sprites.json and make sure its organized like this
+Clear the rest of your hud_text_sprites.json and make sure it's organized like this
 ```json
 {
 	// HUD texts
