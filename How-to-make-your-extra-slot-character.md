@@ -293,8 +293,8 @@ Clear the rest of your hud_text_sprites.json and make sure it's organized like t
 
 
 
-## Peelout and dropdash sprites:
-The following ones needs you to go to your char.(number) file.
+## Peelout and drop dash sprites:
+The following ones need you to go to your char.(number) file.
 
 Now we must go to our char(number) file and search peelout, make sure you find this line of code
 
@@ -305,26 +305,26 @@ Something like this:
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1108990781093593108/Screenshot_2023-05-18_213229.png?width=1026&height=297)
  
-Do the same thing for the dropdash too, just add character_slot(number) in character_slot%d_dropdash_%d or do it like in the image above.
+Do the same thing for the drop dash too, just add character_slot(number) in character_slot%d_dropdash_%d or do it like in the image above.
 
-Now time to go to the json files. First we go to character_sonic_peelout.json and the we will replace the “sonic_peelout” with the name you chose to call your peelout string.
-In my case I do it like this.
+Now time to go to the json files. First, we go to character_sonic_peelout.json and then we will replace the “sonic_peelout” with the name you chose to call your peelout string.
+In my case, I do it like this.
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1108990897787514911/Screenshot_2023-05-18_223621.png?width=1064&height=232)
  
-We do the same thing with the dropdash, replace “sonic_dropdash ” with how you named your keystring.
+We do the same thing with the drop dash, replace “sonic_dropdash ” with how you named your keystring.
  
 ![](https://discord.com/channels/894047188689227857/1104981939938668605)
 
 ## Monitors:
 
-There is an easy way we can add set this up for your ES character.
+There is an easy way we can add and set this up for your ES character.
  
 This is what the current function looks like.
 
 Replace it with this instead
 
-Have this in text
+Have this in the text
 
 ``	//@ Original function taken from sonic3air_dev/scripts/objects/basics/monitor.lemon``
 ```jsx
@@ -348,24 +348,20 @@ We now must go to our monitors.json file and replace “monitor_icon_sonic” or
     else if (type == 0x02 && Renderer.hasCustomSprite("eggman-lrz-blue-12") && System.getGlobalVariableValueByName("EggmanBlue.disableMonitorReplacement") != 1)
     return "monitor_icon_eggman"
 ```
-This allows compability with Blue glasses eggman, but make sure the Robotnik monitor in your monitors.json is still called “monitor_icon_robotnik” and make sure to put blue glasses eggman in a higher priority than any ES mod you have in your mod list.
+This allows compatibility with Blue Glasses Eggman, but make sure the Robotnik monitor in your monitors.json is still called “monitor_icon_robotnik” and make sure to put Blue Glasses Eggman in a higher priority than any ES mod you have in your mod list.
 
-Now for the custom speedshoes option.
+Now for the custom speed shoes option.
 
-The mod.json provided to you in this tutorial comes pre-installed with the things needed to set up your custom speedshoes monitor. But if you want to add it manually consider the following
+The mod.json provided to you in this tutorial comes pre-installed with the things needed to set up your custom speed shoes monitor. But if you want to add it manually consider the following
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1114418556378026014/Screenshot_2023-06-02_230116.jpg?width=643&height=598)
 
-This is how a normal mod.json file looks like. And this is how we will add our settings. We add a , after the second bracket that contains the “metadata” and we type “Settings”:. After that place the blocks {}
+This is what a normal mod.json file looks like, and this is how we will add our settings. We add a , after the second bracket that contains the “metadata” and we type “Settings:". After that place the brackets, {}, just like in this image:
  
 ![](https://media.discordapp.net/attachments/1104981939938668605/1114299603236442233/Screenshot_2023-05-19_102047.png?width=618&height=348)
 
 
-Just like in this image.
-
-
-
-In the blocks we do the same but with [], also known as arrays.
+In the brackets, we do the same but with the square brackets, []:
  
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1114419152703209482/Imagen2.png?width=595&height=427)
@@ -374,36 +370,35 @@ Next up, we add the following inside our second settings blocks.
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1114418556378026014/Screenshot_2023-06-02_230116.jpg?width=643&height=598)
 
-Very important to ´put the coma in every line after the orange “” for InternalName, DisplayName, Variable, Defaultvalue, category and the numbers in the options except the last number, such as the 1 in this image.
+Very important to ´put the comma in every line after the orange “” for `InternalName`, `DisplayName`, `Variable`, `Defaultvalue`, `Category` and the numbers in the options except the last number, such as the 1 in this image:
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1114303265857880115/Screenshot_2023-06-02_151933.jpg?width=730&height=456)
  
-Internal name, you can name it how you want but we will call it here "Unique Template speed shoes"
+Internal name, you can name it how you want but we will call it here "Unique Template speed shoes":
 ![](https://media.discordapp.net/attachments/1104981939938668605/1114420661016858644/Imagen3.jpg?width=440&height=29)
 
-Display name is how the option will be named when you go see it in the options. So if I call my display name “Speed Shoes Icon” It will show up there.
+`DisplayName` is how the option will be named when you go see it in the options. So if I call my `DisplayName` “Speed Shoes Icon” It will show up there:
  
 ![](https://media.discordapp.net/attachments/1104981939938668605/1114299602959597668/Screenshot_2023-05-19_105846.png?width=1440&height=253)
 
-Variable is the most important one. I recommend calling the variable Slot(number)_Speed_Shoes or in my case Template_Speed_Shoes.
+`Variable` is the most important one. I recommend calling the variable Slot(number)_Speed_Shoes or in my case Template_Speed_Shoes.
 
 
-Now go to the beginning of your char(number).lemon file and put  global bool Slot(number)_Speed_Shoes or Template_Speed_Shoes if you are me.
+Now go to the beginning of your char(number).lemon file and put global bool Slot(number)_Speed_Shoes or Template_Speed_Shoes if you are me.
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1114299602414358588/Screenshot_2023-05-19_111506.png?width=584&height=114)
  
-Like this. Above ExtraChar.startup_char(number)()
+Put it above `ExtraChar.startup_char(number)()`
 
-Default value is the number that automatically sets the option chosen in the mod settings. This is determined by “options”. 
+`Defaultvalue` is the number that automatically sets the option chosen in the mod settings. This is determined by “options”. 
 
-Category is utilized to organize a categorize your options in the mod settings. You can make multiple and call them however you like. 
-Options is how we can set up our speedshoes, they can also be used to let other people playing your mod choose if they want to have the speedshoes or not.  
+`Category` is utilized to organize a categorize your options in the mod settings. You can make multiple and call them however you like. 
+Options are how we can set up our speed shoes, they can also be used to let other people playing your mod choose if they want to have the speed shoes or not.  
 
 Here is how we are going to set our options
 ![](https://media.discordapp.net/attachments/1104981939938668605/1114299377247338618/Screenshot_2023-06-02_145939.jpg?width=274&height=132)
 
- 
-We will set up how blocks and put the number 0 and 1.
+We will set up how blocks and put the numbers 0 and 1.
 
 With 0, write “0”: and make another “” which can be named what you want. I will call it “Unique”. After that, put a coma (,) after the orange ““ so that “1” can work.
 
@@ -413,7 +408,7 @@ We can add more numbers other than 0 and 1, with the same method of how to add i
 
 Finally, remember the global bool from our variable from earlier, time to use it now.
 ```jsx
-In our char(number).lemon we go to function u64 ExtraChar.getIconSpriteKey_char(number)(u8 type) after the eggman monitor we write the following:
+In our char(number).lemon we go to function u64 ExtraChar.getIconSpriteKey_char(number)(u8 type) after the Eggman monitor we write the following:
     else if (type == 0x04 && Yourvariable == 0)
         return "monitor_icon_slot(num)shoes”
 ```
