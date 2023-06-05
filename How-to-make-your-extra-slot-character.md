@@ -400,30 +400,36 @@ Here is how we are going to set our options
 
 We will set up how blocks and put the numbers 0 and 1.
 
-With 0, write “0”: and make another “” which can be named what you want. I will call it “Unique”. After that, put a coma (,) after the orange ““ so that “1” can work.
+With 0, write “0”: and make another “” which can be named what you want. I will call it “Unique”. After that, put a comma (,) after the orange ““ so that “1” can work.
 
-Next up we go with the “1”. Just like with 0, write “1”: then make another “” which you can call anything but I will call “Default”. Don’t put a coma after the second “” .
+Next up we go with the “1”. Just like with 0, write “1”: then make another “” which you can call anything but I will call “Default”. Don’t put a comma after the second “”.
 
-We can add more numbers other than 0 and 1, with the same method of how to add it, only the last number in the options should not have a coma (,) just like how 1 doesn’t have it in the image.
+We can add more numbers other than 0 and 1, with the same method of how to add it, only the last number in the options should not have a comma (,) just like how 1 doesn’t have it in the image.
 
 Finally, remember the global bool from our variable from earlier, time to use it now.
+In our char(number).lemon we go to `ExtraChar.getIconSpriteKey_char(number)(u8 type)` after the Eggman monitor we'll write the following:
 ```jsx
-In our char(number).lemon we go to function u64 ExtraChar.getIconSpriteKey_char(number)(u8 type) after the Eggman monitor we write the following:
+function u64 ExtraChar.getIconSpriteKey_char(number)(u8 type)
+{
+
     else if (type == 0x04 && Yourvariable == 0)
         return "monitor_icon_slot(num)shoes”
+}
 ```
 
 Then we go back to our monitors.json file and replace "monitor_icon_speedshoes" with “monitor_icon_Templateshoes”
 
 And lastly, add the following:
+```jsx
     else
         return base.ExtraChar.getIconSpriteKey_char105(type)
 
     return 0x00
+```
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1114299602179457074/Screenshot_2023-05-19_131942.png?width=1379&height=234)
  
-Just like in this image, of course, the “template” chosen throughout this section my choice, you should call them based on how you call them in the tutorial.
+Just like in this image, of course, the “template” chosen throughout this section is my choice, you should call them based on how you call them in the tutorial.
 
 And now you have your custom monitors ready!
 
