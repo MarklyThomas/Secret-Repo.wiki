@@ -121,7 +121,10 @@ Now let's get a .json file and call it dataSel_105.json
 Then, set up the json file like this
  
 Make sure your sprite key for the data/ act select sprite is called dataSel_Slot(num) and the one to set the life icons should be called dataSel_lifeContinue_Slot(num).
-IMPORTANT: Your data select sprites should be png. Otherwise, when you go see your sprite in the data select, it can look like this.
+
+IMPORTANT
+
+Your data select sprites should be png. Otherwise, when you go see your sprite in the data select, it can look like this.
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1114299751718998157/Screenshot_2023-05-27_151002.png?width=285&height=304)
 
