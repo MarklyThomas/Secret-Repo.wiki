@@ -16,6 +16,15 @@ This is made easier with the help of the framework, with built-in functions and 
 
 * Go to https://github.com/Cloudydude/ECSv8-Character-ID-Randomizer and make a fork of this repository.
 
+## Resources
+
+Empty .lemon file
+
+(https://cdn.discordapp.com/attachments/1104981939938668605/1114779116365946961/file.lemon)
+
+Empty.json file
+
+(https://cdn.discordapp.com/attachments/1104981939938668605/1115066220102832178/file.json)
 
 ## Recommended tools 
 ```
@@ -28,14 +37,6 @@ https://graphicsgale.com/us/
 For coding use Visual Studio Code or Notepad++
 https://code.visualstudio.com/Download
 https://notepad-plus-plus.org/downloads/
-```
-## Resources
-```
-Empty .lemon file
-[https://cdn.discordapp.com/attachments/1104981939938668605/11147791163659469](https://cdn.discordapp.com/attachments/1104981939938668605/1114779116365946961/file.lemon)
-
-Empty.json file
-[https://cdn.discordapp.com/attachments/1104981939938668605/111506622010283](https://cdn.discordapp.com/attachments/1104981939938668605/1115066220102832178/file.json)
 ```
 
 
@@ -114,8 +115,7 @@ Again, it's important to not make the name very long. After that put the file in
 
 Now let's get a .json file and call it dataSel_105.json
 
-
-
+![](https://media.discordapp.net/attachments/1114303266138890320/1115520393592176650/datae.png?width=642&height=64)
 
 
 Then, set up the json file like this
@@ -123,7 +123,14 @@ Then, set up the json file like this
 Make sure your sprite key for the data/ act select sprite is called dataSel_Slot(num) and the one to set the life icons should be called dataSel_lifeContinue_Slot(num).
 IMPORTANT: Your data select sprites should be png. Otherwise, when you go see your sprite in the data select, it can look like this.
 
+![](https://media.discordapp.net/attachments/1104981939938668605/1114299751718998157/Screenshot_2023-05-27_151002.png?width=285&height=304)
 
+Also, when setting up our sprites you will notice "Rect": " " and "Center": " ". These are used to set up the position of the sprites.
+This is where the animation editor comes into hand. They can help you sett the offkeys for any sprite. Remember the offkeys don’t have to be the same as the ones chosen in the tutorials and depends on your spritesheet, however, you can use the offkeys of the templates to help you how to set your sprites properly.
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1114778941933244416/a.png?width=642&height=373)
+ 
+In the frame properties section of the animation editor, you can adjust how your sprites are positioned, this can be helpful to assure your sprite is not offset.
 
 
 Then, set up the json file like this
@@ -203,7 +210,10 @@ Then put them all together in the sprites folder.
 Now go to sonic3air_game\doc\modding\palettes.
 Depending on which character you chose, get their character_palette_(character) and bluesphere_palette_(character) files. Then put them in the palettes folder.
 After that, replace the (character) with your reserved slot name. Like the following:
+
+
 ![](https://media.discordapp.net/attachments/1104981939938668605/1109703201889976320/Screenshot_2023-05-20_224332.png?width=285&height=163)
+
 
 # Naming the files for the ES character to work.**
 
@@ -396,6 +406,8 @@ Put it above `ExtraChar.startup_char(number)()`
 Options are how we can set up our speed shoes, they can also be used to let other people playing your mod choose if they want to have the speed shoes or not.  
 
 Here is how we are going to set our options
+
+
 ![](https://media.discordapp.net/attachments/1104981939938668605/1114299377247338618/Screenshot_2023-06-02_145939.jpg?width=274&height=132)
 
 We will set up how blocks and put the numbers 0 and 1.
