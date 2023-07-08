@@ -450,4 +450,232 @@ And now you have your custom monitors ready!
 
 ![](https://media.discordapp.net/attachments/1104981939938668605/1114422025931464714/Screenshot_2023-05-13_210222.png?width=405&height=163)
 
+# Data select clear sprites:
+
+Well you beat the game with your characters, you fought the dreaded Mecha Sonic, the intimidating Fire breath and the horrifying Pointdexter. Lets set our Data select clear sprites to celebrate our victory!
+Lets go back to our dataselect.json file and add the following:
+
+dataSel_savePortrait_slot(number) for save with no emeralds
+dataSel_savePortrait_superslot(number) for when you acquire the chaos emeralds
+dataSel_savePortrait_clear_slot(number) for when you have all super emeralds.
+ 
+Set it up like this.
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1127097293678596156/Screenshot_2023-07-07_212239.jpg?width=1155&height=246)
+
+
+# Knuckles cutscene sprites:
+Remember when I said we will get to the cutscene sprites for Knuckles? Now is the time. 
+First we need to set up a renderhook for Knuckles.
+```jsx
+function void Standalone.renderCutsceneKnuckles(u8 variant, s16 px, s16 py, u16 renderQueue)
+{
+    u64 key = 0
+    bool prioFlag = (objA0.sprite_attributes & sprite_attribute.PRIORITY) != 0
+    if (objA0.update_address == 0x063466) && (global.xtrachar == 107)
+    {
+        key = stringformat("cutscene_slot107_%d_0x%02x", variant, objA0.animation.sprite)
+        if (Renderer.hasCustomSprite(key))
+        {
+            Renderer.drawCustomSprite(key, px, py, 0x80, objA0.render_flags | (prioFlag ? SPRITE_FLAG_PRIO : 0), renderQueue)
+            return
+        }
+    }
+
+    base.Standalone.renderCutsceneKnuckles(variant, px, py, renderQueue)
+}
+```
+
+Place the code somewhere in your char(number) file
+Now open cutscene_knuckles_5.json.
+In the file just replace any instance of cutscene_knuckles with cutscene_slot(number). 
+ 
+![](https://media.discordapp.net/attachments/1104981939938668605/1127097292650971267/Screenshot_2023-07-07_223313.jpg?width=1091&height=349)
+
+And rename your bmp file to cutscene_slot(number).bmp and call your json file cutscene_slot(number).json
+After that you should be golden!
+
+
+# Blue sphere bumpers:
+This one should be easy. The key for the blue sphere bumper is bump_slot(number)  And the frames need to be from bump_slot(number)_0x00 to bump_slot(number)_0x07. Make a new json file and call it bump_slot(number).json
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1127097293343031336/Screenshot_2023-07-07_220112.jpg?width=950&height=233)
+
+
+
+
+## Mod compatibility:
+
+This section is to set up compatibility with mods ES Mighty, Ray and Amy are compatible with:
+
+
+# CD Spring twirl Remastered
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1127099646347583598/Screenshot_2023-07-05_213439.jpg?width=777&height=440)
+
+
+Real talk, we are going to learn how to add compability with SCD spring twirl remastered.
+This part is not mandatory and you can put the codes for mod compatibility anywhere, but to be more organized lets make a new .lemon file called “Mod compatibility.lemon” the name should speak for itself.
+Now we first need to set up the code for the spring twirl.  Replace CHARACTER_SONIC with CHARACTER_TAILS or CHARACTER_KNUCKLES if your character is not Sonic.
+
+```jsx
+//@ Function taken from sonic3air_dev/scripts/standalone/rendering/render_character.lemon
+// Replace CHARACTER_SONIC with CHARACTER_TAILS or CHARACTER_KNUCKLES if your character is not Sonic.
+function string getCharacterSpriteKey(u8 character)
+{
+    if (global.xtrachar == (number) && character == CHARACTER_SONIC && char.state == 0x31)
+    {
+        return "character_slot(number)"
+    }
+    return base.getCharacterSpriteKey(character)
+}
+```
+
+And paste this in your new Mod compatibility.lemon file
+
+Now we set up our own sprites.
+
+I recommend to make/use a new json file to add mod compatibility.
+
+In that json file you call the keys for the twirl as  character_(number)_springtwirl.
+
+We can add as many frames to our spring twirl as we want. But it depends on the number of sprites you use. In this case we only have 5
+ 
+For those who will only use 5 frames like me, order the sprites in the animation editor like this.
+ 
+The front facing sprite must be character_slot(number)_springtwirl_0
+ 
+The back facing must be character_slot(number)_springtwirl_1
+ 
+The back facing sprite but flipped must be character_slot(number)_springtwirl_2
+ 
+The front facing sprite but flipped should be called character_slot(number)_springtwirl_3
+ 
+And finally the middle facing sprite must be called character_slot(number)_springtwirl_4
+
+Use the animation editor to center the sprites or do any other fixes.
+
+
+# Falling Sprites for All:
+
+Put this in Mod compatibility.lemon file and make the appropriate changes.  Replace CHARACTER_SONIC with CHARACTER_TAILS or CHARACTER_KNUCKLES if your character is not Sonic.
+
+```jsx
+// Replace CHARACTER_SONIC with CHARACTER_TAILS or CHARACTER_KNUCKLES if your character is not Sonic.
+function string getESCharacterFallSpriteKey(u8 character, u8 extrachar)
+{
+    if (extrachar == (number) && character == CHARACTER_SONIC)
+    {
+        return "Slot(number)_falling_anim"
+    }
+    return base.getESCharacterFallSpriteKey(character, extrachar)
+}
+```
+
+If you want to add more sprite to your falling animation, do this instead:
+
+```jsx
+// Replace CHARACTER_SONIC with CHARACTER_TAILS or CHARACTER_KNUCKLES if your character is not Sonic.
+function string getESCharacterFallSpriteKey(u8 character, u8 extrachar)
+{
+    if (extrachar == (number) && character == CHARACTER_SONIC)
+    {
+        return "Slot(number)_falling_anim_%d"
+    }
+    return base.getESCharacterFallSpriteKey(character, extrachar)
+}
+```
+
+
+
+You can set up the animation speed of your falling sprites to how much you like.
+
+```jsx
+// Replace CHARACTER_SONIC with CHARACTER_TAILS or CHARACTER_KNUCKLES if your character is not Sonic.
+function u8 FallAnimSpeed(u8 character, u8 extrachar)
+{
+
+    if (global.xtrachar ==(number) && character == CHARACTER_SONIC)
+    {
+        return 1
+    }
+    return base.FallAnimSpeed(character, extrachar)
+
+}
+```
+
+Time to add our spritekey in the “Modcompatibility”.json 
+
+If your only going to use one frame( you are not using _%d) for your falling sprite, just use the key from the falling code.
+ 
+
+If you want to add more frames (you are using _%d) the frames start with 0 and you add more than one but this how you set up at least 2 frames.
+ 
+
+
+
+
+
+## Animated signposts:
+
+Now we are going to add animated signposts.
+First of all we need to put this code in our own Mod compatibility.lemon file
+
+```jsx
+function u64 GetXtraName(u8 xtrachar, u8 char)
+{
+     if (xtrachar == 105 && char == CHARACTER_SONIC)
+        return "Signslot105"
+
+     return base.GetXtraName(xtrachar, char)
+ }
+```
+
+We should make/use a new json file to avoid clutter so lets make a new one for our animated signposts, lets call it Goal_animes_slot(number).json
+Like the spring twirl sprites before it, the frames should start with 0. Make sure there all called Goal_animes_Signslot(number).
+ 
+Mania inspired signposts:
+This is the easiest one to add.
+All you need is the sprite and the key, which is maniainsp_signpost_slot(number).
+Lets go back to our Mod compatibility.json and add it
+ 
+
+
+
+
+
+Sonic 3 Complete level select:
+Now finally lets make our character compatible with the s3c level select.
+Add this code in your Mod Compatibility.json
+
+```jsx
+function string RenderExtraCharIcon(u8 xtrachar)
+{
+    if (xtrachar == (number))
+        return "Slot(number)S3c"
+
+    return base.RenderExtraCharIcon(xtrachar)
+}
+```
+
+After that, we add our key in the Mod compatibility.json file
+ 
+Extra Save Slots:
+And lastly we are adding compatibility with Extra save slots for our ES characters
+
+We don’t actually need any code to add compatibility to the mod, only the json keys.
+```jsx
+
+Normal ending portrait in the data select is: ESS_Zone_Es[num]_0
+Super ending portrait in the data select is: ESS_Zone_Es[num]_1
+Hyper/100% ending portrait in the data select is : ESS_Zone_Es[num]_2
+The continue icon in the data select menu is : ESS_Cont_Es[num]
+The life icon in the data select menu is : ESS_Life_Es[num]
+And finally, the portrait of the character is: ESS_Char_Es[num]
+Lets go back to our dataSel_105.json and add our keys like this.
+```
+ 
+I highly suggest using the animation editor to set up your sprites for ESS properly.
+
+Now your ES character is compatible with all the mods (that I know of) that are compatible with ES Mighty, Ray and Amy.
 
