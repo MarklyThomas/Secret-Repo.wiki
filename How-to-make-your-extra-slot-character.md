@@ -810,6 +810,8 @@ Knuckles:
 
 [https://cdn.discordapp.com/attachments/1104981939938668605/1127818541874290788/comp_character_knux.json](https://cdn.discordapp.com/attachments/1104981939938668605/1127818541874290788/comp_character_knux.json)
 
+For these you will have to replace the number from slot_ as there based on templates.
+
 Once again the animation editor is helpful to know the keys to certain sprites.
 
 
