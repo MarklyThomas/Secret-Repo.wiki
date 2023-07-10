@@ -542,14 +542,25 @@ In that json file you call the keys for the twirl as  character_(number)_springt
 We can add as many frames to our spring twirl as we want. But it depends on the number of sprites you use. In this case we only have 5
  
 For those who will only use 5 frames like me, order the sprites in the animation editor like this.
- 
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1127808711801438259/Screenshot_2023-07-05_224020.jpg?width=498&height=558) 
+
 The front facing sprite must be character_slot(number)_springtwirl_0
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1127808711495258132/Screenshot_2023-07-05_224047.jpg?width=504&height=558)
  
 The back facing must be character_slot(number)_springtwirl_1
+
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1127808710933237760/Screenshot_2023-07-05_224058.jpg?width=377&height=396)
  
 The back facing sprite but flipped must be character_slot(number)_springtwirl_2
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1127808710643814410/Screenshot_2023-07-05_225038.jpg?width=458&height=353)
  
 The front facing sprite but flipped should be called character_slot(number)_springtwirl_3
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1127808710367006820/Screenshot_2023-07-05_225203.jpg?width=313&height=327)
  
 And finally the middle facing sprite must be called character_slot(number)_springtwirl_4
 
@@ -633,18 +644,24 @@ function u64 GetXtraName(u8 xtrachar, u8 char)
 
 We should make/use a new json file to avoid clutter so lets make a new one for our animated signposts, lets call it Goal_animes_slot(number).json
 Like the spring twirl sprites before it, the frames should start with 0. Make sure there all called Goal_animes_Signslot(number).
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1127097294756511805/Screenshot_2023-07-07_130459.jpg?width=1034&height=146)
  
-Mania inspired signposts:
+# Mania inspired signposts:
+
 This is the easiest one to add.
+
 All you need is the sprite and the key, which is maniainsp_signpost_slot(number).
+
 Lets go back to our Mod compatibility.json and add it
  
-
+![](https://media.discordapp.net/attachments/1104981939938668605/1127097294462931035/Screenshot_2023-07-07_132135.jpg?width=1066&height=238)
 
 
 
 
 Sonic 3 Complete level select:
+
 Now finally lets make our character compatible with the s3c level select.
 Add this code in your Mod Compatibility.json
 
@@ -659,6 +676,8 @@ function string RenderExtraCharIcon(u8 xtrachar)
 ```
 
 After that, we add our key in the Mod compatibility.json file
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1127097294056062976/Screenshot_2023-07-07_134701.jpg?width=1143&height=270)
  
 Extra Save Slots:
 And lastly we are adding compatibility with Extra save slots for our ES characters
@@ -674,8 +693,111 @@ The life icon in the data select menu is : ESS_Life_Es[num]
 And finally, the portrait of the character is: ESS_Char_Es[num]
 Lets go back to our dataSel_105.json and add our keys like this.
 ```
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1127097292965548114/Screenshot_2023-07-07_222912.jpg?width=1243&height=318)
  
 I highly suggest using the animation editor to set up your sprites for ESS properly.
 
 Now your ES character is compatible with all the mods (that I know of) that are compatible with ES Mighty, Ray and Amy.
 
+### Extras (For those who want to go beyond just having your characters in the main game)
+
+## Title cards:
+
+Lets add title cards for our characters now. 
+
+We will need the renderhook to set up our title card :
+
+``` jsx
+function bool Standalone.onWriteToSpriteTable(s16 px, s16 py, u16 renderQueue)
+{
+    if (global.xtrachar == (number) && objA0.update_address == 0x02d8e2) && (Custom_Template_Titlecards == 0) //&& global.zone != 0x0c
+    {
+        u64 key = stringformat("titlecard_%d", global.xtrachar)
+        if (Renderer.hasCustomSprite(key))
+        {
+            Renderer.drawCustomSprite(key, px - 0x20, py - 0x40, 0x00, SPRITE_FLAG_PRIO | SPRITE_FLAG_NO_GLOBAL_TINT, renderQueue)
+            return true
+        }
+    }
+
+    // Return the base function
+    return base.Standalone.onWriteToSpriteTable(px, py, renderQueue)
+}
+```
+
+You can put this code anywhere, preferably in your char(number).lemon file
+
+Now put this key titlecard_(number) I recommend putting the key in a new json file, simply have it be called titlecards.json
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1127815733246709830/Screenshot_2023-07-09_221641.jpg?width=923&height=106)
+
+## Competition mode:
+
+Now we will learn how to make our characters work in competition mode!
+
+Here is how we are going to do it:
+
+Make them load in the competition mode:
+
+We need to make our character load in the competition mode before doing any of the following steps
+// Sets the availability status of the character for selection in the Competition menu.
+function bool ExtraChar.CompetitionMode.isCharacterAvailable(u8 xtrachar)
+{
+    // Check
+    if (xtrachar == (number))
+        return true
+    
+    // Call the base function
+    return base.ExtraChar.CompetitionMode.isCharacterAvailable(xtrachar)
+}
+
+
+Setting up sprites (GIMP ONLY; PC ONLY)
+Now is time to make the sprites.
+There is an easy way to make the competition mode sprites, a method I like to call “The GIMP Method”
+ 
+First we  open GIMP and set up our sprite.
+ 
+Next we use this red image and place it over our sprite
+ 
+You will need to extend it if needed.
+ 
+Make sure when extending the red image, its on the layer of the image AND turn off any changes to the quality of the image.
+ 
+Now right click on wand icon and you will find color selection tool.
+ 
+ 
+Use the color tool to CTRL + T the red image. After that, hide the red image and use edit and clear on the layer of your sprite.
+ 
+And finally use zealous crop to unite them all
+ 
+The sprites may not be perfect and may require a bit of editing, but at least you have an easy way to make them.
+Setting up the sprites in the json file.
+The zip file for Sonic 3 air does not offer resources for competition mode sprites or json keys, so use have json keys for Sonic, Tails and Knuckles here.
+
+
+Once again the animation editor is helpful to know the keys to certain sprites.
+
+
+
+Genesis accurate palette coloring.
+Here is a way on how to make you palette hardware accurate to the original Sonic 3 and Knuckles!
+You can do this method without GIMP but I am not aware on which software you can do it.
+
+ 
+
+The are the RGB values for genesis palettes. Make sure when making Genesis accurate palettes, round the RGB values of your color to the closest numbers in this image.
+
+Let's say you use the color picker tool from Gimp on a color and you see this:
+ 
+
+Make sure 0..255 is set and not 0..100.
+
+What you wanna do is round the numbers in the R, G, and B tabs to the nearest number in this image.
+All of those are the closest to 216, so they'd all be 216.
+ 
+If you get a number that you're not sure about, you can just do something like, 226 - 252 = -26 * -1 = 26 or 226 - 216 = 10.
+If you get a number that's in the middle of both, then you can decide on your own which way it should round. 
+For example, if the value in the R tab is 18. It's 18 away from 0 and 36, you can decide which one the number rounds.
+I would round up (36 in this case) if I'm trying to get a darker color. Or down (0 in this example), if I'm trying to get a lighter color.
