@@ -741,6 +741,7 @@ Here is how we are going to do it:
 Make them load in the competition mode:
 
 We need to make our character load in the competition mode before doing any of the following steps
+
 // Sets the availability status of the character for selection in the Competition menu.
 function bool ExtraChar.CompetitionMode.isCharacterAvailable(u8 xtrachar)
 {
@@ -751,43 +752,77 @@ function bool ExtraChar.CompetitionMode.isCharacterAvailable(u8 xtrachar)
     // Call the base function
     return base.ExtraChar.CompetitionMode.isCharacterAvailable(xtrachar)
 }
+Place this code preferably in your char(number).lemon file
 
+# Setting up sprites (GIMP ONLY; PC ONLY)
 
-Setting up sprites (GIMP ONLY; PC ONLY)
 Now is time to make the sprites.
+
 There is an easy way to make the competition mode sprites, a method I like to call “The GIMP Method”
+
  
 First we  open GIMP and set up our sprite.
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1127817079559573534/Screenshot_2023-07-08_173235.jpg?width=552&height=558)
  
 Next we use this red image and place it over our sprite
- 
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1127817459051794532/image_16.png?width=34&height=34)
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1127817079282745484/Screenshot_2023-07-08_173335.jpg?width=566&height=558) 
+
 You will need to extend it if needed.
  
 Make sure when extending the red image, its on the layer of the image AND turn off any changes to the quality of the image.
  
+![](https://media.discordapp.net/attachments/1104981939938668605/1127817078045425744/Screenshot_2023-07-08_174613.jpg?width=198&height=153)
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1127817079047856158/Screenshot_2023-07-08_173447.jpg?width=46&height=49)
+
 Now right click on wand icon and you will find color selection tool.
  
- 
+ ![](https://media.discordapp.net/attachments/1104981939938668605/1127817078821376000/Screenshot_2023-07-08_173632.jpg?width=562&height=558)
+
 Use the color tool to CTRL + T the red image. After that, hide the red image and use edit and clear on the layer of your sprite.
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1127817078288687266/Screenshot_2023-07-08_174103.jpg?width=265&height=265)
  
 And finally use zealous crop to unite them all
  
 The sprites may not be perfect and may require a bit of editing, but at least you have an easy way to make them.
-Setting up the sprites in the json file.
+
+# Setting up the sprites in the json file.
+
 The zip file for Sonic 3 air does not offer resources for competition mode sprites or json keys, so use have json keys for Sonic, Tails and Knuckles here.
 
+Sonic:
+
+[https://cdn.discordapp.com/attachments/1104981939938668605/1127818456327270482/comp_character_sonic.json](https://cdn.discordapp.com/attachments/1104981939938668605/1127818456327270482/comp_character_sonic.json)
+
+Tails (includes json for his tails):
+
+[https://cdn.discordapp.com/attachments/1104981939938668605/1127818337347440650/comp_character_slot106.json](https://cdn.discordapp.com/attachments/1104981939938668605/1127818337347440650/comp_character_slot106.json)
+
+[https://cdn.discordapp.com/attachments/1104981939938668605/1127818364316811334/comp_character_slot106_tails.json](https://cdn.discordapp.com/attachments/1104981939938668605/1127818364316811334/comp_character_slot106_tails.json)
+
+
+Knuckles:
+
+[https://cdn.discordapp.com/attachments/1104981939938668605/1127818541874290788/comp_character_knux.json](https://cdn.discordapp.com/attachments/1104981939938668605/1127818541874290788/comp_character_knux.json)
 
 Once again the animation editor is helpful to know the keys to certain sprites.
 
 
-
 Genesis accurate palette coloring.
+
 Here is a way on how to make you palette hardware accurate to the original Sonic 3 and Knuckles!
 You can do this method without GIMP but I am not aware on which software you can do it.
 
- 
+![](https://media.discordapp.net/attachments/1104981939938668605/1127819617570660372/3D293011-8FE0-4009-B997-A38B51ECB0B9.png?width=949&height=100) 
 
 The are the RGB values for genesis palettes. Make sure when making Genesis accurate palettes, round the RGB values of your color to the closest numbers in this image.
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1127808710136299602/Screen_Shot_2023-05-12_at_12.35.12_AM.png?width=648&height=558)
 
 Let's say you use the color picker tool from Gimp on a color and you see this:
  
@@ -795,9 +830,15 @@ Let's say you use the color picker tool from Gimp on a color and you see this:
 Make sure 0..255 is set and not 0..100.
 
 What you wanna do is round the numbers in the R, G, and B tabs to the nearest number in this image.
+
 All of those are the closest to 216, so they'd all be 216.
  
 If you get a number that you're not sure about, you can just do something like, 226 - 252 = -26 * -1 = 26 or 226 - 216 = 10.
+
 If you get a number that's in the middle of both, then you can decide on your own which way it should round. 
+
+![](https://media.discordapp.net/attachments/1104981939938668605/1127808709851090985/Screen_Shot_2023-05-12_at_12.37.15_AM.png?width=644&height=558)
+
 For example, if the value in the R tab is 18. It's 18 away from 0 and 36, you can decide which one the number rounds.
+
 I would round up (36 in this case) if I'm trying to get a darker color. Or down (0 in this example), if I'm trying to get a lighter color.
