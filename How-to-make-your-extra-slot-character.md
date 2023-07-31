@@ -752,6 +752,19 @@ function bool ExtraChar.CompetitionMode.isCharacterAvailable(u8 xtrachar)
     // Call the base function
     return base.ExtraChar.CompetitionMode.isCharacterAvailable(xtrachar)
 }
+
+If you want to add the Tails Tails normally has, use this code
+function bool AddCompTails(u8 ExtraChar)
+{
+    // Usage example:
+    if (ExtraChar == number)
+    {
+     return true
+     }
+     return base.AddCompTails(ExtraChar)
+    return false
+}
+
 Place this code preferably in your char(number).lemon file
 
 # Setting up sprites (GIMP ONLY; PC ONLY)
