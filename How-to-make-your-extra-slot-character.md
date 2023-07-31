@@ -741,7 +741,7 @@ Here is how we are going to do it:
 Make them load in the competition mode:
 
 We need to make our character load in the competition mode before doing any of the following steps
-
+``` jsx
 // Sets the availability status of the character for selection in the Competition menu.
 function bool ExtraChar.CompetitionMode.isCharacterAvailable(u8 xtrachar)
 {
@@ -752,8 +752,10 @@ function bool ExtraChar.CompetitionMode.isCharacterAvailable(u8 xtrachar)
     // Call the base function
     return base.ExtraChar.CompetitionMode.isCharacterAvailable(xtrachar)
 }
+``` 
 
 If you want to add the Tails Tails normally has, use this code
+``` jsx
 function bool AddCompTails(u8 ExtraChar)
 {
     // Usage example:
@@ -764,6 +766,7 @@ function bool AddCompTails(u8 ExtraChar)
      return base.AddCompTails(ExtraChar)
     return false
 }
+``` 
 
 Place this code preferably in your char(number).lemon file
 
