@@ -1,124 +1,110 @@
-#  Introduction:
+# Introduction:
 
-Extra slot characters are character mods with custom movesets, sprites, HUD, etc, that do not replace Sonic, Tails, or Knuckles.
-This is made easier with the help of the framework, with built-in functions and features and a detailed document that can help you have all the necessary functions for your characters.
-##  Important
-* Make sure to download the framework here and in your mod list, the framework must be below the Extra Slot character.
+Extra slot characters are character modifications featuring custom movesets, sprites, HUD elements, etc., without replacing Sonic, Tails, or Knuckles. Creating these characters is simplified with the assistance of the framework, which offers built-in functions, features, and a comprehensive guide to ensure you have all the necessary tools for developing your characters.
 
-* https://sonic3air.boards.net/thread/28/esu-framework
+## Important:
 
-* You may want to reserve your character slot if you want to share your extra slot character with the world, so that your slot has not already been chosen and/or conflicts with another reserved slot.
+* Ensure that you download the framework from this link. In your mod list, the framework must be positioned below the Extra Slot character.
+  * Framework Link: [ESU Framework](https://sonic3air.boards.net/thread/28/esu-framework)
 
-* To add your characters' IDs to the registered list, you need to follow a few simple steps:
-* Register on github.com if you haven't already. 
+* If you intend to share your extra slot character with the community, consider reserving your character slot. This prevents your slot from being previously chosen or conflicting with another reserved slot.
 
-* Go to https://randomizer.extra-character-slots.com/ and generate any ID.
+* To include your character's IDs in the registered list, follow these steps:
+  1. Sign up on github.com if you haven't already.
+  2. Visit [this link](https://randomizer.extra-character-slots.com/) to generate an ID.
+  3. Go to [this GitHub repository](https://github.com/Cloudydude/ECSv8-Character-ID-Randomizer) and fork it.
 
-* Go to https://github.com/Cloudydude/ECSv8-Character-ID-Randomizer and make a fork of this repository.
+## Resources:
 
-## Resources
+Empty .lemon file: [Download Link](https://cdn.discordapp.com/attachments/1104981939938668605/1114779116365946961/file.lemon)
 
-Empty .lemon file
+Empty .json file: [Download Link](https://cdn.discordapp.com/attachments/1104981939938668605/1115066220102832178/file.json)
 
-(https://cdn.discordapp.com/attachments/1104981939938668605/1114779116365946961/file.lemon)
+## Recommended Tools:
 
-Empty.json file
+- [Sonic 3 Animation Editor](https://files.gamebanana.com/tools/setup_3b4e2.exe) (Instant download link)
+- Any sprite software (recommended: GraphicsGale, Aseprite, or GIMP)
+  - [GraphicsGale](https://graphicsgale.com/us/)
+  - [Aseprite](https://www.aseprite.org/#buy)
+  - [GIMP](https://www.gimp.org/downloads/)
+- For coding, use Visual Studio Code or Notepad++
+  - [Visual Studio Code](https://code.visualstudio.com/Download)
+  - [Notepad++](https://notepad-plus-plus.org/downloads/)
 
-(https://cdn.discordapp.com/attachments/1104981939938668605/1115066220102832178/file.json)
+For Visual Studio Code, ensure you click on the provided icon to access the marketplace.
 
-## Recommended tools 
-```
-Sonic 3 Animation editor (Instant download link)
-https://files.gamebanana.com/tools/setup_3b4e2.exe
-Any software for sprites (recommend Graphics Gale or Asesprite or Gimp)
-https://www.gimp.org/downloads/
-[https://www.aseprite.org/#buy](https://www.aseprite.org/%23buy)
-https://graphicsgale.com/us/
-For coding use Visual Studio Code or Notepad++
-https://code.visualstudio.com/Download
-https://notepad-plus-plus.org/downloads/
-```
+![VS Code Marketplace](https://media.discordapp.net/attachments/1104981939938668605/1109705252535554122/Screenshot_2023-05-14_124155.png?width=58&height=58)
 
+Search for "s3air" to find the required plugin for lemon scripting.
 
-For Visual Studio Code, make sure you click on this icon to enter the marketplace
+![VS Code Plugin](https://media.discordapp.net/attachments/1104981939938668605/1109705252241936524/Screenshot_2023-05-14_124838.png?width=408&height=303)
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1109705252535554122/Screenshot_2023-05-14_124155.png?width=58&height=58)
- 
-Then type s3air and you will find the plugin needed for lemon scripting.
+# Setting Up Your Files:
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1109705252241936524/Screenshot_2023-05-14_124838.png?width=408&height=303)
- 
-# Setting up our files.
-We will start with some basic things we need to do to set up or extra slot character.
+Let's begin by establishing the foundational steps to set up your extra slot character.
 
+1. Create a folder – feel free to name it as you prefer. In this guide, we'll use the name "ES example."
 
-First, make a folder, you can call it anything, in this tutorial, we will call it ES example.
+   ![Create Folder](https://media.discordapp.net/attachments/1104981939938668605/1114407558636118047/1.png?width=203&height=43)
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1114407558636118047/1.png?width=203&height=43)
- 
-In this folder, we must make 3 more folders, and call them palettes, scripts and sprites.
+2. Within this folder, create three subfolders named "palettes," "scripts," and "sprites."
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1114407558111821824/2.png?width=284&height=97)
- 
-Next, we must go to s3air-extra-character-slots-unlimited-main\scripts\charscripts to get your char(number) file and copy and paste it into your charscripts file.
-If you want your character to be based on Tails or Knuckles or want to give Sonic a partner replaces CHARS_SONIC_ALONE in your ExtraChar.startup_charnumber() function void with these:
+   ![Create Subfolders](https://media.discordapp.net/attachments/1104981939938668605/1114407558111821824/2.png?width=284&height=97)
 
-```
-CHARS_TAILS_ALONE
-CHARS_SONIC_AND_TAILS
-CHARS_KNUCKLES_ALONE
-```
-For this tutorial, however, we will stick with CHARS_SONIC_ALONE
+3. Obtain the "char(number)" file from the "s3air-extra-character-slots-unlimited-main\scripts\charscripts" directory. Copy and paste this file into your newly created "charscripts" folder.
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1114407557826617407/Screenshot_2023-05-15_105632.png?width=427&height=99)
+   If your character is based on Tails, Knuckles, or Sonic's partner, replace "CHARS_SONIC_ALONE" in your `ExtraChar.startup_charnumber()` function with one of the following:
+   - CHARS_TAILS_ALONE
+   - CHARS_SONIC_AND_TAILS
+   - CHARS_KNUCKLES_ALONE
 
-Next, we must have a mod.json file. Have this file and use it in your folder:
-This one doesn't have any options:
-https://cdn.discordapp.com/attachments/1104981939938668605/1114779172993245184/mod.json
+   For this tutorial, we'll stick with "CHARS_SONIC_ALONE."
 
-This one does, however:
-https://cdn.discordapp.com/attachments/1104981939938668605/1107371230710988951/mod.json
+   ![Replace Character](https://media.discordapp.net/attachments/1104981939938668605/1114407557826617407/Screenshot_2023-05-15_105632.png?width=427&height=99)
 
-Now you must add the following main file in your scripts folder.
+4. Create a "mod.json" file and place it in your folder. You can choose between two options:
+   - [No options mod.json](https://cdn.discordapp.com/attachments/1104981939938668605/1114779172993245184/mod.json)
+   - [Mod.json with options](https://cdn.discordapp.com/attachments/1104981939938668605/1107371230710988951/mod.json)
 
-[https://cdn.discordapp.com/attachments/1104981939938668605/11144144434728878]
+5. Inside the "scripts" folder, add the required main file:
+   [Main File Link](https://cdn.discordapp.com/attachments/1104981939938668605/11144144434728878)
 
-After that, make a folder in the scripts folder called charscripts.
+6. Create a new subfolder within the "scripts" folder named "charscripts."
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1114407558405439649/Screenshot_2023-05-15_103715.png?width=156&height=78)
+   ![Create Subfolder](https://media.discordapp.net/attachments/1104981939938668605/1114407558405439649/Screenshot_2023-05-15_103715.png?width=156&height=78)
 
-Next, use download and open this lemon file to set up your character in the data select
+7. Download and open this lemon file to configure your character in the data select:
+   [Lemon File](https://cdn.discordapp.com/attachments/1104981939938668605/11077163379812)
 
-[https://cdn.discordapp.com/attachments/1104981939938668605/11077163379812](https://cdn.discordapp.com/attachments/1104981939938668605/11077163379812)
+   Locate the provided function:
+   ```jsx
+   function string ExtraChar.getCharacterName(u8 xtrachar)
+   {
+       if (xtrachar == 105)
+           return "ES template"
+       return base.ExtraChar.getCharacterName(xtrachar)
+   }
+   ```
 
-Here you will see the following name
-``` jsx
-function string ExtraChar.getCharacterName(u8 xtrachar)
-{
-    if (xtrachar == 105)
-        return "ES template"
-    return base.ExtraChar.getCharacterName(xtrachar)
-}
-```
-Replace the number 105 in the xtrachar == file line with the number you chose and “ES template” with the name of your ES character, make sure to not make your name very long and to not remove the ”” that contains the name.
+   Replace "105" with the chosen character number and "ES template" with your character's name. Ensure the name isn't excessively long, and retain the quotation marks.
 
-For example, if I made an ES mod based on Mecha Sonic MK.II and he has slot 163, I would set up my file like this:
-``` jsx
-function string ExtraChar.getCharacterName(u8 xtrachar)
-{
-    if (xtrachar == 163)
-        return "Mecha Sonic"
-    return base.ExtraChar.getCharacterName(xtrachar)
-}
-```
-Again, it's important to not make the name very long. After that put the file in your charscripts folder
+   For example, if your character is Mecha Sonic MK.II with slot 163:
+   ```jsx
+   function string ExtraChar.getCharacterName(u8 xtrachar)
+   {
+       if (xtrachar == 163)
+           return "Mecha Sonic"
+       return base.ExtraChar.getCharacterName(xtrachar)
+   }
+   ```
 
-Now let's get a .json file and call it dataSel_105.json
+   Place this file in the "charscripts" folder.
 
-![](https://media.discordapp.net/attachments/1114303266138890320/1115520393592176650/datae.png?width=642&height=64)
+8. Create a ".json" file named "dataSel_105.json" with the following structure:
 
+   ![JSON File Structure](https://media.discordapp.net/attachments/1114303266138890320/1115520393592176650/datae.png?width=642&height=64)
 
-Then, set up the json file like this
+   Set up the content of the JSON file as shown in the example.
  
 Make sure your sprite key for the data/ act select sprite is called dataSel_Slot(num) and the one to set the life icons should be called dataSel_lifeContinue_Slot(num).
 
