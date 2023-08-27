@@ -105,104 +105,102 @@ Let's begin by establishing the foundational steps to set up your extra slot cha
    ![JSON File Structure](https://media.discordapp.net/attachments/1114303266138890320/1115520393592176650/datae.png?width=642&height=64)
 
    Set up the content of the JSON file as shown in the example.
- 
-Make sure your sprite key for the data/ act select sprite is called dataSel_Slot(num) and the one to set the life icons should be called dataSel_lifeContinue_Slot(num).
 
-IMPORTANT
+To ensure smooth functioning of your character's sprites, follow these next steps carefully.
 
-Your data select sprites should be png. Otherwise, when you go see your sprite in the data select, it can look like this.
+**Sprite Naming Conventions:**
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1114299751718998157/Screenshot_2023-05-27_151002.png?width=285&height=304)
+1. For the data/act select sprite, the sprite key should be named `dataSel_Slot(num)`. Additionally, the key for setting the life icons should be `dataSel_lifeContinue_Slot(num)`.
 
-Also, when setting up our sprites you will notice "Rect": " " and "Center": " ". These are used to set up the position of the sprites.
-This is where the animation editor comes into hand. They can help you sett the offkeys for any sprite. Remember the offkeys don’t have to be the same as the ones chosen in the tutorials and depends on your spritesheet, however, you can use the offkeys of the templates to help you how to set your sprites properly.
+**Important Note:**
+Ensure that your data select sprites are in PNG format. Otherwise, you might encounter issues like the example shown below.
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1114778941933244416/a.png?width=642&height=373)
- 
-In the frame properties section of the animation editor, you can adjust how your sprites are positioned, this can be helpful to assure your sprite is not offset.
+![Sprite Issue](https://media.discordapp.net/attachments/1104981939938668605/1114299751718998157/Screenshot_2023-05-27_151002.png?width=285&height=304)
 
+**Sprite Positioning and Animation:**
 
-Then, set up the json file like this
+In the animation editor, pay attention to the "Rect" and "Center" attributes. These attributes define the position of your sprites. The animation editor will be your ally in setting up offkeys for various sprites. Keep in mind that your offkeys might not necessarily match those in the tutorials. The exact offkeys depend on your spritesheet. You can, however, use template offkeys as a guide to correctly position your sprites.
 
-Next, we need to set up sprites for our characters and a sprite sheet. If you already have a character in mind and all the sprites needed are ready, you can skip this part.
+![Sprite Positioning](https://media.discordapp.net/attachments/1104981939938668605/1114778941933244416/a.png?width=642&height=373)
 
-Go to sonic3air_game\doc\modding\sprites in your zip file of Sonic 3 air.
-Then get the following files that will be used for this tutorial.
-```
-* hud_life_sprites.json
-* hud_life_sprites.png
-* hud_text_sprites.json
-* monitors.bmp
-* monitors.json
-* result_nameplate.json
-```
-If your Es character is based on Sonic, get the following files:
-```
-* signpost_sonic.bmp
-* bluesphere_sonic.bmp
-* bluesphere_sonic.json
-* character_sonic.bmp
-* character_sonic.json
-* character_sonic_dropdash.json
-* character_sonic_peelout.bmp
-* character_sonic_peelout.json
-* character_sonic_snowboarding.bmp
-* character_sonic_snowboarding.json
-* character_supersonic.bmp
-* character_supersonic.json
-* continue_icon_sonic_wait.bmp
-* continue_icon_sonic_wait.json
-* endpose_sonic.bmp
-* endpose_sonic.json
-* endpose_supersonic.bmp
-* endpose_supersonic.json
-* character_sonic_continue.bmp
-* character_sonic_continue.json
-* character_sonic_ending.bmp
-* endpose_supersonic.json
-* endpose_supersonic.bmp
-```
-If your Es character is based on Tails, get the following files instead:
-```
-* character_tails.bmp
-* character_tails.json
-* character_tails_continue.bmp
-* character_tails_continue.json
-* character_tails_ending.bmp
-* character_tails_ending.json
-* character_tails_tails.bmp
-* character_tails_tails.json
-* continue_icon_tails_tails_wait.bmp
-* continue_icon_tails_tails_wait.json
-* continue_icon_tails_wait.bmp
-* continue_icon_tails_wait.json
-* signpost_tails.bmp
-```
-If your Es character is based on Knuckles, get the following files instead:
-```
-* continue_icon_knuckles_wait.json
-* continue_icon_knuckles_wait.bmp
-* character_knuckles_continue.json
-* character_knuckles_continue.bmp
-* character_knuckles.json
-* character_knuckles.bmp
-* bluesphere_knuckles.json
-* bluesphere_knuckles.bmp
-* tornado_knuckles.json
-* tornado_knuckles.bmp
-* signpost_knuckles.bmp
-* endpose_knuckles.json
-* endpose_knuckles.bmp
-```
-We will deal with the cutscene sprites for Knuckles soon.
-Then put them all together in the sprites folder.
-Now go to sonic3air_game\doc\modding\palettes.
-Depending on which character you chose, get their character_palette_(character) and bluesphere_palette_(character) files. Then put them in the palettes folder.
-After that, replace the (character) with your reserved slot name. Like the following:
+Within the animation editor's frame properties section, you can adjust sprite positioning. This feature is useful to ensure that your sprite aligns correctly and isn't offset.
 
+**JSON File Setup:**
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1109703201889976320/Screenshot_2023-05-20_224332.png?width=285&height=163)
+Next, structure your JSON file as shown in the example.
 
+Now, let's move on to setting up sprites for your character. If you already have a character in mind and have all the necessary sprites prepared, you can skip this section.
+
+1. Navigate to `sonic3air_game\doc\modding\sprites` within your Sonic 3 Air zip file. Retrieve the following files required for this tutorial:
+   - `hud_life_sprites.json`
+   - `hud_life_sprites.png`
+   - `hud_text_sprites.json`
+   - `monitors.bmp`
+   - `monitors.json`
+   - `result_nameplate.json`
+
+2. If your ES character is based on Sonic, obtain the following files instead:
+   - `signpost_sonic.bmp`
+   - `bluesphere_sonic.bmp`
+   - `bluesphere_sonic.json`
+   - `character_sonic.bmp`
+   - `character_sonic.json`
+   - `character_sonic_dropdash.json`
+   - `character_sonic_peelout.bmp`
+   - `character_sonic_peelout.json`
+   - `character_sonic_snowboarding.bmp`
+   - `character_sonic_snowboarding.json`
+   - `character_supersonic.bmp`
+   - `character_supersonic.json`
+   - `continue_icon_sonic_wait.bmp`
+   - `continue_icon_sonic_wait.json`
+   - `endpose_sonic.bmp`
+   - `endpose_sonic.json`
+   - `endpose_supersonic.bmp`
+   - `endpose_supersonic.json`
+   - `character_sonic_continue.bmp`
+   - `character_sonic_continue.json`
+   - `character_sonic_ending.bmp`
+   - `endpose_supersonic.json`
+   - `endpose_supersonic.bmp`
+
+3. For an ES character based on Tails, retrieve these files:
+   - `character_tails.bmp`
+   - `character_tails.json`
+   - `character_tails_continue.bmp`
+   - `character_tails_continue.json`
+   - `character_tails_ending.bmp`
+   - `character_tails_ending.json`
+   - `character_tails_tails.bmp`
+   - `character_tails_tails.json`
+   - `continue_icon_tails_tails_wait.bmp`
+   - `continue_icon_tails_tails_wait.json`
+   - `continue_icon_tails_wait.bmp`
+   - `continue_icon_tails_wait.json`
+   - `signpost_tails.bmp`
+
+4. For an ES character based on Knuckles, retrieve these files:
+   - `continue_icon_knuckles_wait.json`
+   - `continue_icon_knuckles_wait.bmp`
+   - `character_knuckles_continue.json`
+   - `character_knuckles_continue.bmp`
+   - `character_knuckles.json`
+   - `character_knuckles.bmp`
+   - `bluesphere_knuckles.json`
+   - `bluesphere_knuckles.bmp`
+   - `tornado_knuckles.json`
+   - `tornado_knuckles.bmp`
+   - `signpost_knuckles.bmp`
+   - `endpose_knuckles.json`
+   - `endpose_knuckles.bmp`
+
+5. Gathered the necessary sprite files, place them all in the "sprites" folder.
+
+6. In the `sonic3air_game\doc\modding\palettes` directory, get the appropriate palette files based on your character choice. These files are named `character_palette_(character)` and `bluesphere_palette_(character)`. Place them in the "palettes" folder.
+
+   Remember to replace `(character)` with your reserved slot name, as shown below:
+
+   ![Palette Example](https://media.discordapp.net/attachments/1104981939938668605/1109703201889976320/Screenshot_2023-05-20_224332.png?width=285&height=163)
 
 # Naming the files for the ES character to work.**
 
