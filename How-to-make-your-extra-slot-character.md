@@ -446,7 +446,7 @@ dataSel_savePortrait_clear_slot(number) for when you have all super emeralds.
  
 Set it up like this.
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1127097293678596156/Screenshot_2023-07-07_212239.jpg?width=1155&height=246)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/6.Data%20select%20clear%20sprites/1.jpg)
 
 
 # Knuckles cutscene sprites:
@@ -475,7 +475,7 @@ Place the code somewhere in your char(number) file
 Now open cutscene_knuckles_5.json.
 In the file just replace any instance of cutscene_knuckles with cutscene_slot(number). 
  
-![](https://media.discordapp.net/attachments/1104981939938668605/1127097292650971267/Screenshot_2023-07-07_223313.jpg?width=1091&height=349)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/7.Knuckles%20cutscene/1.jpg)
 
 And rename your bmp file to cutscene_slot(number).bmp and call your json file cutscene_slot(number).json
 After that you should be golden!
@@ -484,7 +484,7 @@ After that you should be golden!
 # Blue sphere bumpers:
 This one should be easy. The key for the blue sphere bumper is bump_slot(number)  And the frames need to be from bump_slot(number)_0x00 to bump_slot(number)_0x07. Make a new json file and call it bump_slot(number).json
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1127097293343031336/Screenshot_2023-07-07_220112.jpg?width=950&height=233)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/8.Blue%20sphere%20bumpers/1.jpg)
 
 
 
@@ -496,7 +496,7 @@ This section is to set up compatibility with mods ES Mighty, Ray and Amy are com
 
 # CD Spring twirl Remastered
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1127099646347583598/Screenshot_2023-07-05_213439.jpg?width=777&height=440)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/9.Mod%20compatibility/Spring%20Twirl%20CD/Gods%20love%20has%20its%20limits.jpg)
 
 
 Real talk, we are going to learn how to add compability with SCD spring twirl remastered.
@@ -525,27 +525,28 @@ I recommend to make/use a new json file to add mod compatibility.
 In that json file you call the keys for the twirl as  character_(number)_springtwirl.
 
 We can add as many frames to our spring twirl as we want. But it depends on the number of sprites you use. In this case we only have 5
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/9.Mod%20compatibility/Spring%20Twirl%20CD/1.jpg)
  
 For those who will only use 5 frames like me, order the sprites in the animation editor like this.
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1127808711801438259/Screenshot_2023-07-05_224020.jpg?width=498&height=558) 
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/9.Mod%20compatibility/Spring%20Twirl%20CD/2.jpg) 
 
 The front facing sprite must be character_slot(number)_springtwirl_0
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1127808711495258132/Screenshot_2023-07-05_224047.jpg?width=504&height=558)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/9.Mod%20compatibility/Spring%20Twirl%20CD/3.jpg)
  
 The back facing must be character_slot(number)_springtwirl_1
 
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1127808710933237760/Screenshot_2023-07-05_224058.jpg?width=377&height=396)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/9.Mod%20compatibility/Spring%20Twirl%20CD/4.jpg)
  
 The back facing sprite but flipped must be character_slot(number)_springtwirl_2
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1127808710643814410/Screenshot_2023-07-05_225038.jpg?width=458&height=353)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/9.Mod%20compatibility/Spring%20Twirl%20CD/5.jpg)
  
 The front facing sprite but flipped should be called character_slot(number)_springtwirl_3
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1127808710367006820/Screenshot_2023-07-05_225203.jpg?width=313&height=327)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/9.Mod%20compatibility/Spring%20Twirl%20CD/6.jpg)
  
 And finally the middle facing sprite must be called character_slot(number)_springtwirl_4
 
@@ -603,11 +604,13 @@ function u8 FallAnimSpeed(u8 character, u8 extrachar)
 Time to add our spritekey in the “Modcompatibility”.json 
 
 If your only going to use one frame( you are not using _%d) for your falling sprite, just use the key from the falling code.
+
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/9.Mod%20compatibility/Spring%20Twirl%20CD/7.jpg)
  
 
 If you want to add more frames (you are using _%d) the frames start with 0 and you add more than one but this how you set up at least 2 frames.
  
-
+https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/9.Mod%20compatibility/Spring%20Twirl%20CD/8.jpg
 
 
 
@@ -630,7 +633,7 @@ function u64 GetXtraName(u8 xtrachar, u8 char)
 We should make/use a new json file to avoid clutter so lets make a new one for our animated signposts, lets call it Goal_animes_slot(number).json
 Like the spring twirl sprites before it, the frames should start with 0. Make sure there all called Goal_animes_Signslot(number).
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1127097294756511805/Screenshot_2023-07-07_130459.jpg?width=1034&height=146)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/9.Mod%20compatibility/Animated%20signposts/1.jpg)
  
 # Mania inspired signposts:
 
@@ -640,7 +643,7 @@ All you need is the sprite and the key, which is maniainsp_signpost_slot(number)
 
 Lets go back to our Mod compatibility.json and add it
  
-![](https://media.discordapp.net/attachments/1104981939938668605/1127097294462931035/Screenshot_2023-07-07_132135.jpg?width=1066&height=238)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/9.Mod%20compatibility/Mania%20inspired%20signposts/1.jpg)
 
 
 
@@ -662,7 +665,7 @@ function string RenderExtraCharIcon(u8 xtrachar)
 
 After that, we add our key in the Mod compatibility.json file
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1127097294056062976/Screenshot_2023-07-07_134701.jpg?width=1143&height=270)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/9.Mod%20compatibility/Post%20S3clevelselect.jpg)
  
 Extra Save Slots:
 And lastly we are adding compatibility with Extra save slots for our ES characters
@@ -679,7 +682,7 @@ And finally, the portrait of the character is: ESS_Char_Es[num]
 Lets go back to our dataSel_105.json and add our keys like this.
 ```
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1127097292965548114/Screenshot_2023-07-07_222912.jpg?width=1243&height=318)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/9.Mod%20compatibility/ESS.jpg)
  
 I highly suggest using the animation editor to set up your sprites for ESS properly.
 
@@ -715,7 +718,7 @@ You can put this code anywhere, preferably in your char(number).lemon file
 
 Now put this key titlecard_(number) I recommend putting the key in a new json file, simply have it be called titlecards.json
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1127815733246709830/Screenshot_2023-07-09_221641.jpg?width=923&height=106)
+![](https://raw.githubusercontent.com/MarklyThomas/Secret-Repo/main/Images/10.Extras/Titlecard/1.webp)
 
 ## Competition mode:
 
