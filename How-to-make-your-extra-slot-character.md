@@ -1,4 +1,7 @@
 # Introduction:
+![](https://raw.githubusercontent.com/MarklyThomas/Secret-Repo/main/Images/1.Introduction/1.webp) ![](https://raw.githubusercontent.com/MarklyThomas/Secret-Repo/main/Images/1.Introduction/2.webp) ![](https://raw.githubusercontent.com/MarklyThomas/Secret-Repo/main/Images/1.Introduction/3.webp)
+
+
 
 Extra slot characters are character modifications featuring custom movesets, sprites, HUD elements, etc., without replacing Sonic, Tails, or Knuckles. Creating these characters is simplified with the assistance of the framework, which offers built-in functions, features, and a comprehensive guide to ensure you have all the necessary tools for developing your characters.
 
@@ -33,11 +36,9 @@ Empty .json file: [Download Link](https://cdn.discordapp.com/attachments/1104981
 
 For Visual Studio Code, ensure you click on the provided icon to access the marketplace.
 
-![VS Code Marketplace](https://media.discordapp.net/attachments/1104981939938668605/1109705252535554122/Screenshot_2023-05-14_124155.png?width=58&height=58)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/2.Important%20tools/2.png)
 
 Search for "s3air" to find the required plugin for lemon scripting.
-
-![VS Code Plugin](https://media.discordapp.net/attachments/1104981939938668605/1109705252241936524/Screenshot_2023-05-14_124838.png?width=408&height=303)
 
 # Setting Up Your Files:
 
@@ -45,11 +46,11 @@ Let's begin by establishing the foundational steps to set up your extra slot cha
 
 1. Create a folder – feel free to name it as you prefer. In this guide, we'll use the name "ES example."
 
-   ![Create Folder](https://media.discordapp.net/attachments/1104981939938668605/1114407558636118047/1.png?width=203&height=43)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/3.The%20basics/1.png)
 
 2. Within this folder, create three subfolders named "palettes," "scripts," and "sprites."
 
-   ![Create Subfolders](https://media.discordapp.net/attachments/1104981939938668605/1114407558111821824/2.png?width=284&height=97)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/3.The%20basics/2.png)
 
 3. Obtain the "char(number)" file from the "s3air-extra-character-slots-unlimited-main\scripts\charscripts" directory. Copy and paste this file into your newly created "charscripts" folder.
 
@@ -60,7 +61,6 @@ Let's begin by establishing the foundational steps to set up your extra slot cha
 
    For this tutorial, we'll stick with "CHARS_SONIC_ALONE."
 
-   ![Replace Character](https://media.discordapp.net/attachments/1104981939938668605/1114407557826617407/Screenshot_2023-05-15_105632.png?width=427&height=99)
 
 4. Create a "mod.json" file and place it in your folder. You can choose between two options:
    - [No options mod.json](https://cdn.discordapp.com/attachments/1104981939938668605/1114779172993245184/mod.json)
@@ -71,7 +71,7 @@ Let's begin by establishing the foundational steps to set up your extra slot cha
 
 6. Create a new subfolder within the "scripts" folder named "charscripts."
 
-   ![Create Subfolder](https://media.discordapp.net/attachments/1104981939938668605/1114407558405439649/Screenshot_2023-05-15_103715.png?width=156&height=78)
+   ![Create Subfolder](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/3.The%20basics/3.png)
 
 7. Download and open this lemon file to configure your character in the data select:
    [Lemon File](https://cdn.discordapp.com/attachments/1104981939938668605/11077163379812)
@@ -102,7 +102,7 @@ Let's begin by establishing the foundational steps to set up your extra slot cha
 
 8. Create a ".json" file named "dataSel_105.json" with the following structure:
 
-   ![JSON File Structure](https://media.discordapp.net/attachments/1114303266138890320/1115520393592176650/datae.png?width=642&height=64)
+   ![JSON File Structure](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/3.The%20basics/4.png)
 
    Set up the content of the JSON file as shown in the example.
 
@@ -115,13 +115,13 @@ To ensure smooth functioning of your character's sprites, follow these next step
 **Important Note:**
 Ensure that your data select sprites are in PNG format. Otherwise, you might encounter issues like the example shown below.
 
-![Sprite Issue](https://media.discordapp.net/attachments/1104981939938668605/1114299751718998157/Screenshot_2023-05-27_151002.png?width=285&height=304)
+![Sprite Issue](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/3.The%20basics/5.png)
 
 **Sprite Positioning and Animation:**
 
 In the animation editor, pay attention to the "Rect" and "Center" attributes. These attributes define the position of your sprites. The animation editor will be your ally in setting up offkeys for various sprites. Keep in mind that your offkeys might not necessarily match those in the tutorials. The exact offkeys depend on your spritesheet. You can, however, use template offkeys as a guide to correctly position your sprites.
 
-![Sprite Positioning](https://media.discordapp.net/attachments/1104981939938668605/1114778941933244416/a.png?width=642&height=373)
+![Sprite Positioning](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/3.The%20basics/6.png)
 
 Within the animation editor's frame properties section, you can adjust sprite positioning. This feature is useful to ensure that your sprite aligns correctly and isn't offset.
 
@@ -200,7 +200,7 @@ Now, let's move on to setting up sprites for your character. If you already have
 
    Remember to replace `(character)` with your reserved slot name, as shown below:
 
-   ![Palette Example](https://media.discordapp.net/attachments/1104981939938668605/1109703201889976320/Screenshot_2023-05-20_224332.png?width=285&height=163)
+   ![Palette Example](https://raw.githubusercontent.com/MarklyThomas/Secret-Repo/main/Images/3.The%20basics/7.webp)
 
 # Naming the files for the ES character to work.**
 
@@ -208,7 +208,7 @@ Now, let's move on to setting up sprites for your character. If you already have
 Next up, we need to set up the sprites to make our ES character sprites function properly.
 
 Let’s start with character_(sonic, tails or knuckles).json. We will use the sonic.json file for this tutorial.
-![](https://media.discordapp.net/attachments/1104981939938668605/1108990450808922132/Screenshot_2023-05-18_164305.png?width=594&height=598)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/4.Naming%20the%20files%20for%20the%20ES%20character%20to%20work/Normal%20and%20super/1.png)
 
 “That’s a lot of things, how do I change them all?”
 
@@ -216,16 +216,14 @@ For visual code we use the search icon and we can find all cases of Sonic and re
 
 Like here
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1109703705399402656/Screenshot_2023-05-20_224544.png?width=628&height=598)
-
-![](https://media.discordapp.net/attachments/1104981939938668605/1108990494207381524/Screenshot_2023-05-18_164853.png?width=344&height=111)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/4.Naming%20the%20files%20for%20the%20ES%20character%20to%20work/Normal%20and%20super/2.png)
 
 Make sure to click on the highlighted icon to replace them all. After that, save the edit and change the name of character_(sonic,tails or knuckles).bmp with character_slot(number).bmp and the json file you did the edits with character_slot(number).json
 
 This one is for Sonic only:
 We will do it for Super Sonic next, do the same, replace any case of Sonic and replace it with slot(number).
 
- ![](https://media.discordapp.net/attachments/1104981939938668605/1108990536167211148/Screenshot_2023-05-18_165924.png?width=677&height=598)
+ ![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/4.Naming%20the%20files%20for%20the%20ES%20character%20to%20work/Normal%20and%20super/3.png)
 
 It should be something like this, remember it must be your slot number and not 105 unless your ES character takes slot 105. 
 After that, replace the character_supersonic.json filename with character_superslot(number).json and character_supersonic .bmp with character_superslot(number).bmp.
@@ -250,13 +248,13 @@ Now we got to character_sonic_snowboarding and replace any case of Sonic with sl
 ## Hud sprites
 Now we go to our hud_life_sprites.json file and the inside of the file should be like this.
  
-![](https://media.discordapp.net/attachments/1104981939938668605/1108990592333119599/Screenshot_2023-05-18_172328.png?width=819&height=135)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/4.Naming%20the%20files%20for%20the%20ES%20character%20to%20work/Hud%20lives%20icon/before.png)
 
 For this one, all you need to do is replace the name of the character you're using with their slotnumber.
 
 Just like this.
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1108990642551521392/Screenshot_2023-05-18_172454.png?width=906&height=127)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/4.Naming%20the%20files%20for%20the%20ES%20character%20to%20work/Hud%20lives%20icon/after.png)
  
 Now clear your json file and make sure it looks like this
 ```json
@@ -268,7 +266,7 @@ Now clear your json file and make sure it looks like this
 
 Now we go to hud_text_sprites.json and scroll down until you find this
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1108990700319674368/Screenshot_2023-05-18_174828.png?width=889&height=362)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/4.Naming%20the%20files%20for%20the%20ES%20character%20to%20work/Hud%20bonus%20icon/1.png)
  
 Simply replace, blue, orange, or red with slot(number).
 
@@ -295,23 +293,23 @@ The following ones need you to go to your char.(number) file.
 
 Now we must go to our char(number) file and search peelout, make sure you find this line of code
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1108990825305743430/Screenshot_2023-05-18_220754.png?width=1240&height=273)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/4.Naming%20the%20files%20for%20the%20ES%20character%20to%20work/Peelout%20%26%20Drop%20Dash/1.png)
  
 Once you do simply add the number of your slot on it or simply call it slot(number) instead of character_slot(number)
 Something like this:
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1108990781093593108/Screenshot_2023-05-18_213229.png?width=1026&height=297)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/4.Naming%20the%20files%20for%20the%20ES%20character%20to%20work/Peelout%20%26%20Drop%20Dash/2.png)
  
 Do the same thing for the drop dash too, just add character_slot(number) in character_slot%d_dropdash_%d or do it like in the image above.
 
 Now time to go to the json files. First, we go to character_sonic_peelout.json and then we will replace the “sonic_peelout” with the name you chose to call your peelout string.
 In my case, I do it like this.
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1108990897787514911/Screenshot_2023-05-18_223621.png?width=1064&height=232)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/4.Naming%20the%20files%20for%20the%20ES%20character%20to%20work/Peelout%20%26%20Drop%20Dash/3.png)
  
 We do the same thing with the drop dash, replace “sonic_dropdash ” with how you named your keystring.
  
-![](https://discord.com/channels/894047188689227857/1104981939938668605)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/4.Naming%20the%20files%20for%20the%20ES%20character%20to%20work/Peelout%20%26%20Drop%20Dash/4.png)
 
 ## Monitors:
 
