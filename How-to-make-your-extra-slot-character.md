@@ -314,6 +314,9 @@ We do the same thing with the drop dash, replace “sonic_dropdash ” with how 
 ## Monitors:
 
 There is an easy way we can add and set this up for your ES character.
+
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/4.Naming%20the%20files%20for%20the%20ES%20character%20to%20work/Monitors/1.png)
+
  
 This is what the current function looks like.
 
@@ -349,39 +352,39 @@ Now for the custom speed shoes option.
 
 The mod.json provided to you in this tutorial comes pre-installed with the things needed to set up your custom speed shoes monitor. But if you want to add it manually consider the following
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1114418556378026014/Screenshot_2023-06-02_230116.jpg?width=643&height=598)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/5.Pick%20a%20card%20any%20card%20(options)/1.png)
 
 This is what a normal mod.json file looks like, and this is how we will add our settings. We add a , after the second bracket that contains the “metadata” and we type “Settings:". After that place the brackets, {}, just like in this image:
  
-![](https://media.discordapp.net/attachments/1104981939938668605/1114299603236442233/Screenshot_2023-05-19_102047.png?width=618&height=348)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/5.Pick%20a%20card%20any%20card%20(options)/2.png)
 
 
 In the brackets, we do the same but with the square brackets, []:
  
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1114419152703209482/Imagen2.png?width=595&height=427)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/5.Pick%20a%20card%20any%20card%20(options)/3.png)
 
 Next up, we add the following inside our second settings blocks.
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1114418556378026014/Screenshot_2023-06-02_230116.jpg?width=643&height=598)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/5.Pick%20a%20card%20any%20card%20(options)/4.png)
 
 Very important to ´put the comma in every line after the orange “” for `InternalName`, `DisplayName`, `Variable`, `Defaultvalue`, `Category` and the numbers in the options except the last number, such as the 1 in this image:
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1114303265857880115/Screenshot_2023-06-02_151933.jpg?width=730&height=456)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/5.Pick%20a%20card%20any%20card%20(options)/5.jpg)
  
 Internal name, you can name it how you want but we will call it here "Unique Template speed shoes":
-![](https://media.discordapp.net/attachments/1104981939938668605/1114420661016858644/Imagen3.jpg?width=440&height=29)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/5.Pick%20a%20card%20any%20card%20(options)/6.jpg)
 
 `DisplayName` is how the option will be named when you go see it in the options. So if I call my `DisplayName` “Speed Shoes Icon” It will show up there:
  
-![](https://media.discordapp.net/attachments/1104981939938668605/1114299602959597668/Screenshot_2023-05-19_105846.png?width=1440&height=253)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/5.Pick%20a%20card%20any%20card%20(options)/7.png)
 
 `Variable` is the most important one. I recommend calling the variable Slot(number)_Speed_Shoes or in my case Template_Speed_Shoes.
 
 
 Now go to the beginning of your char(number).lemon file and put global bool Slot(number)_Speed_Shoes or Template_Speed_Shoes if you are me.
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1114299602414358588/Screenshot_2023-05-19_111506.png?width=584&height=114)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/5.Pick%20a%20card%20any%20card%20(options)/8.png)
  
 Put it above `ExtraChar.startup_char(number)()`
 
@@ -393,7 +396,7 @@ Options are how we can set up our speed shoes, they can also be used to let othe
 Here is how we are going to set our options
 
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1114299377247338618/Screenshot_2023-06-02_145939.jpg?width=274&height=132)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/5.Pick%20a%20card%20any%20card%20(options)/9.jpg)
 
 We will set up how blocks and put the numbers 0 and 1.
 
@@ -424,13 +427,13 @@ And lastly, add the following:
     return 0x00
 ```
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1114299602179457074/Screenshot_2023-05-19_131942.png?width=1379&height=234)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/5.Pick%20a%20card%20any%20card%20(options)/10.png)
  
 Just like in this image, of course, the “template” chosen throughout this section is my choice, you should call them based on how you call them in the tutorial.
 
 And now you have your custom monitors ready!
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1114422025931464714/Screenshot_2023-05-13_210222.png?width=405&height=163)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/5.Pick%20a%20card%20any%20card%20(options)/11.png)
 
 # Data select clear sprites:
 
