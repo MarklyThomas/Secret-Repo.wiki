@@ -767,32 +767,39 @@ There is an easy way to make the competition mode sprites, a method I like to ca
  
 First we  open GIMP and set up our sprite.
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1127817079559573534/Screenshot_2023-07-08_173235.jpg?width=552&height=558)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/10.Extras/Gimp/1.png)
  
 Next we use this red image and place it over our sprite
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1127817459051794532/image_16.png?width=34&height=34)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/10.Extras/Gimp/1.5.png)
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1127817079282745484/Screenshot_2023-07-08_173335.jpg?width=566&height=558) 
 
 You will need to extend it if needed.
- 
-Make sure when extending the red image, its on the layer of the image AND turn off any changes to the quality of the image.
- 
-![](https://media.discordapp.net/attachments/1104981939938668605/1127817078045425744/Screenshot_2023-07-08_174613.jpg?width=198&height=153)
+  
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/10.Extras/Gimp/2.png) 
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1127817079047856158/Screenshot_2023-07-08_173447.jpg?width=46&height=49)
 
 Now right click on wand icon and you will find color selection tool.
  
- ![](https://media.discordapp.net/attachments/1104981939938668605/1127817078821376000/Screenshot_2023-07-08_173632.jpg?width=562&height=558)
+ ![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/10.Extras/Gimp/Wand.jpg)
+
+
+This one right here
+
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/10.Extras/Gimp/TASTE%20THE%20RAINBOW.jpg)
 
 Use the color tool to CTRL + T the red image. After that, hide the red image and use edit and clear on the layer of your sprite.
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1127817078288687266/Screenshot_2023-07-08_174103.jpg?width=265&height=265)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/10.Extras/Gimp/3.png)
+
+
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/10.Extras/Gimp/4.png)
  
 And finally use zealous crop to unite them all
+
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/10.Extras/Gimp/5.png)
  
+
 The sprites may not be perfect and may require a bit of editing, but at least you have an easy way to make them.
 
 # Setting up the sprites in the json file.
