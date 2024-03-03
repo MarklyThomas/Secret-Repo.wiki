@@ -8,7 +8,7 @@ Extra slot characters are character modifications featuring custom movesets, spr
 ## Important:
 
 * Ensure that you download the framework from this link. In your mod list, the framework must be positioned below the Extra Slot character.
-  * Framework Link: [ESU Framework](https://sonic3air.boards.net/thread/28/esu-framework)
+  * Framework Link (Included in the submission): [ESU Framework](https://shc.zone/entries/contest2023/893)
 
 * If you intend to share your extra slot character with the community, consider reserving your character slot. This prevents your slot from being previously chosen or conflicting with another reserved slot.
 
@@ -19,9 +19,9 @@ Extra slot characters are character modifications featuring custom movesets, spr
 
 ## Resources:
 
-Empty .lemon file: [Download Link](https://cdn.discordapp.com/attachments/1104981939938668605/1114779116365946961/file.lemon)
+Empty .lemon file: [Download Link](https://github.com/MarklyThomas/Secret-Repo/blob/main/Resources/Empty%20Files/Empty%20lemon%20file.lemon)
 
-Empty .json file: [Download Link](https://cdn.discordapp.com/attachments/1104981939938668605/1115066220102832178/file.json)
+Empty .json file: [Download Link](https://github.com/MarklyThomas/Secret-Repo/blob/main/Resources/Empty%20Files/Empty%20json%20file.json)
 
 ## Recommended Tools:
 
@@ -63,18 +63,18 @@ Let's begin by establishing the foundational steps to set up your extra slot cha
 
 
 4. Create a "mod.json" file and place it in your folder. You can choose between two options:
-   - [No options mod.json](https://cdn.discordapp.com/attachments/1104981939938668605/1114779172993245184/mod.json)
-   - [Mod.json with options](https://cdn.discordapp.com/attachments/1104981939938668605/1107371230710988951/mod.json)
+   - [No options mod.json](https://github.com/MarklyThomas/Secret-Repo/blob/main/Resources/Options/mod%20%20json%20without%20options/mod.json)
+   - [Mod.json with options](https://github.com/MarklyThomas/Secret-Repo/blob/main/Resources/Options/mod%20json%20with%20options%20built%20in/mod.json)
 
 5. Inside the "scripts" folder, add the required main file:
-   [Main File Link](https://cdn.discordapp.com/attachments/1104981939938668605/11144144434728878)
+   [Main File Link](https://github.com/MarklyThomas/Secret-Repo/blob/main/Resources/Main%20file%20needed%20for%20ES%20characters/main.lemon)
 
 6. Create a new subfolder within the "scripts" folder named "charscripts."
 
    ![Create Subfolder](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/3.The%20basics/3.png)
 
 7. Download and open this lemon file to configure your character in the data select:
-   [Lemon File](https://cdn.discordapp.com/attachments/1104981939938668605/11077163379812)
+   [Lemon File](https://github.com/MarklyThomas/Secret-Repo/blob/main/Resources/Data%20select%20lemon%20file/name.lemon)
 
    Locate the provided function:
    ```jsx
@@ -273,7 +273,7 @@ Simply replace, blue, orange, or red with slot(number).
  
 In the same file, go here and simply replace either the text that says continue_icon_(sonic, or tails, or knuckles) with slot(number), in this image, I changed the text that said sonic with slot105.
 
-![](https://discord.com/channels/894047188689227857/1104981939938668605)
+![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/4.Naming%20the%20files%20for%20the%20ES%20character%20to%20work/Hud%20bonus%20icon/2.png)
 
 Clear the rest of your hud_text_sprites.json and make sure it's organized like this
 ```json
@@ -806,20 +806,17 @@ The sprites may not be perfect and may require a bit of editing, but at least yo
 
 The zip file for Sonic 3 air does not offer resources for competition mode sprites or json keys, so use have json keys for Sonic, Tails and Knuckles here.
 
-Sonic:
 
-[https://cdn.discordapp.com/attachments/1104981939938668605/1127818456327270482/comp_character_sonic.json](https://cdn.discordapp.com/attachments/1104981939938668605/1127818456327270482/comp_character_sonic.json)
-
-Tails (includes json for his tails):
-
-[https://cdn.discordapp.com/attachments/1104981939938668605/1127818337347440650/comp_character_slot106.json](https://cdn.discordapp.com/attachments/1104981939938668605/1127818337347440650/comp_character_slot106.json)
-
-[https://cdn.discordapp.com/attachments/1104981939938668605/1127818364316811334/comp_character_slot106_tails.json](https://cdn.discordapp.com/attachments/1104981939938668605/1127818364316811334/comp_character_slot106_tails.json)
+[Sonic](https://github.com/MarklyThomas/Secret-Repo/blob/main/Resources/Competition%20mode%20files/comp_character_sonic.json)
 
 
-Knuckles:
+[Tails](https://github.com/MarklyThomas/Secret-Repo/blob/main/Resources/Competition%20mode%20files/comp_character_slot106.json)
 
-[https://cdn.discordapp.com/attachments/1104981939938668605/1127818541874290788/comp_character_knux.json](https://cdn.discordapp.com/attachments/1104981939938668605/1127818541874290788/comp_character_knux.json)
+
+[Json for his tails](https://github.com/MarklyThomas/Secret-Repo/blob/main/Resources/Competition%20mode%20files/comp_character_slot106_tails.json)
+
+
+[Knuckles](https://github.com/MarklyThomas/Secret-Repo/blob/main/Resources/Competition%20mode%20files/comp_character_knux.json)
 
 For these you will have to replace the number from slot_ as there based on templates.
 
@@ -831,11 +828,11 @@ Genesis accurate palette coloring.
 Here is a way on how to make you palette hardware accurate to the original Sonic 3 and Knuckles!
 You can do this method without GIMP but I am not aware on which software you can do it.
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1127819617570660372/3D293011-8FE0-4009-B997-A38B51ECB0B9.png?width=949&height=100) 
+![](https://raw.githubusercontent.com/MarklyThomas/Secret-Repo/main/Images/10.Extras/Genesis%20palettes/4.webp) 
 
 The are the RGB values for genesis palettes. Make sure when making Genesis accurate palettes, round the RGB values of your color to the closest numbers in this image.
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1127808710136299602/Screen_Shot_2023-05-12_at_12.35.12_AM.png?width=648&height=558)
+![](https://raw.githubusercontent.com/MarklyThomas/Secret-Repo/main/Images/10.Extras/Genesis%20palettes/3.webp)
 
 Let's say you use the color picker tool from Gimp on a color and you see this:
  
@@ -850,7 +847,7 @@ If you get a number that you're not sure about, you can just do something like, 
 
 If you get a number that's in the middle of both, then you can decide on your own which way it should round. 
 
-![](https://media.discordapp.net/attachments/1104981939938668605/1127808709851090985/Screen_Shot_2023-05-12_at_12.37.15_AM.png?width=644&height=558)
+![](https://raw.githubusercontent.com/MarklyThomas/Secret-Repo/main/Images/10.Extras/Genesis%20palettes/1.webp)
 
 For example, if the value in the R tab is 18. It's 18 away from 0 and 36, you can decide which one the number rounds.
 
