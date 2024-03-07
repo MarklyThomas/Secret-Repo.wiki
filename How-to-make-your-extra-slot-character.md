@@ -1,3 +1,5 @@
+### /* [Introduction] starts here */
+
 # Introduction:
 ![](https://raw.githubusercontent.com/MarklyThomas/Secret-Repo/main/Images/1.Introduction/1.webp) ![](https://raw.githubusercontent.com/MarklyThomas/Secret-Repo/main/Images/1.Introduction/2.webp) ![](https://raw.githubusercontent.com/MarklyThomas/Secret-Repo/main/Images/1.Introduction/3.webp)
 
@@ -39,6 +41,11 @@ For Visual Studio Code, ensure you click on the provided icon to access the mark
 ![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/2.Important%20tools/2.png)
 
 Search for "s3air" to find the required plugin for lemon scripting.
+
+### /* [Introduction] ends here */
+
+
+## /* [File setup] starts here */
 
 # Setting Up Your Files:
 
@@ -202,7 +209,14 @@ Now, let's move on to setting up sprites for your character. If you already have
 
    ![Palette Example](https://raw.githubusercontent.com/MarklyThomas/Secret-Repo/main/Images/3.The%20basics/7.webp)
 
+### /* [File setup] ends here */
+
+
+### /* [File naming] starts here */
+
 # Naming the files for the ES character to work.**
+
+/* [character_slot(number) and character_superslot(number)] starts here */
 
 ## character_slot(number) and character_superslot(number)
 Next up, we need to set up the sprites to make our ES character sprites function properly.
@@ -228,6 +242,11 @@ We will do it for Super Sonic next, do the same, replace any case of Sonic and r
 It should be something like this, remember it must be your slot number and not 105 unless your ES character takes slot 105. 
 After that, replace the character_supersonic.json filename with character_superslot(number).json and character_supersonic .bmp with character_superslot(number).bmp.
 
+
+/* [character_slot(number) and character_superslot(number)] ends here */
+
+###/* [Signpost] starts here */
+
 ## Signpost
 Here is how you set our signpost. Replace the character name in "signpost_(character)" of the character you choose and replace the character with slot(number)_0x0Y. Replace the Y with 0, 1 or 2 if your character is based on Sonic, Tails or Knuckles respectively.
 Then clear the rest of your file and make it look like this:
@@ -238,12 +257,20 @@ Then clear the rest of your file and make it look like this:
 
 }
 ```
+###/* [Signpost] ends here */
+
+
+###/* [character_slot(number)_snowboarding] starts here */
 
 ## character_slot(number)_snowboarding 
 
 This is also for Sonic only:
 
 Now we got to character_sonic_snowboarding and replace any case of Sonic with slot(number) and change the name of character_sonic_snowboarding.json with character_slot(number)_snowboarding.json and character_sonic_snowboarding.bmp with character_slot(number)_snowboarding.bmp
+
+###/* [character_slot(number)_snowboarding] ends here */
+
+### /* [ Hud elements] starts here */
 
 ## Hud sprites
 Now we go to our hud_life_sprites.json file and the inside of the file should be like this.
@@ -285,8 +312,10 @@ Clear the rest of your hud_text_sprites.json and make sure it's organized like t
 	"continue_icon_slot105":    { "File": "hud_text_sprites.png", "Rect": "0,82,20,24",  "Center": "12,24" }
 }
 ```
+### /* [ Hud elements] ends here */
 
 
+### /* [Peelout and dropdash sprites] starts here */
 
 ## Peelout and drop dash sprites:
 The following ones need you to go to your char.(number) file.
@@ -310,6 +339,15 @@ In my case, I do it like this.
 We do the same thing with the drop dash, replace “sonic_dropdash ” with how you named your keystring.
  
 ![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/4.Naming%20the%20files%20for%20the%20ES%20character%20to%20work/Peelout%20%26%20Drop%20Dash/4.png)
+
+
+### /* [Peelout and dropdash sprites] ends here */
+
+
+
+
+
+### /* [Monitors] starts here */
 
 ## Monitors:
 
@@ -433,7 +471,14 @@ Just like in this image, of course, the “template” chosen throughout this se
 
 And now you have your custom monitors ready!
 
+
+
 ![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/5.Pick%20a%20card%20any%20card%20(options)/11.png)
+
+### /* [Monitors] ends here */
+
+
+### /* [Data select clear sprites] starts here */
 
 # Data select clear sprites:
 
@@ -448,6 +493,9 @@ Set it up like this.
 
 ![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/6.Data%20select%20clear%20sprites/1.jpg)
 
+### /* [Data select clear sprites] ends here */
+
+### /* [Knuckles cutscene sprites] starts here */
 
 # Knuckles cutscene sprites:
 Remember when I said we will get to the cutscene sprites for Knuckles? Now is the time. 
@@ -478,21 +526,32 @@ In the file just replace any instance of cutscene_knuckles with cutscene_slot(nu
 ![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/7.Knuckles%20cutscene/1.jpg)
 
 And rename your bmp file to cutscene_slot(number).bmp and call your json file cutscene_slot(number).json
+
 After that you should be golden!
 
+### /* [Knuckles cutscene sprites] ends here */
+
+
+### /* [Blue sphere bumpers] starts here */
 
 # Blue sphere bumpers:
 This one should be easy. The key for the blue sphere bumper is bump_slot(number)  And the frames need to be from bump_slot(number)_0x00 to bump_slot(number)_0x07. Make a new json file and call it bump_slot(number).json
 
 ![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/8.Blue%20sphere%20bumpers/1.jpg)
 
+### /* [Blue sphere bumpers] ends here */
 
 
+## /* [File naming] ends here */
+
+
+### /* [Mod compatibility] starts here */
 
 ## Mod compatibility:
 
 This section is to set up compatibility with mods ES Mighty, Ray and Amy are compatible with:
 
+### /* [CD Spring twirl Remastered] starts here */
 
 # CD Spring twirl Remastered
 
@@ -552,6 +611,10 @@ And finally the middle facing sprite must be called character_slot(number)_sprin
 
 Use the animation editor to center the sprites or do any other fixes.
 
+### /* [CD Spring twirl Remastered] ends here */
+
+
+### /* [Falling Sprites for All] starts here */
 
 # Falling Sprites for All:
 
@@ -612,8 +675,10 @@ If you want to add more frames (you are using _%d) the frames start with 0 and y
  
 https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/9.Mod%20compatibility/Spring%20Twirl%20CD/8.jpg
 
+### /* [Falling Sprites for All] ends here */
 
 
+### /* [Animated signposts] starts here */
 
 ## Animated signposts:
 
@@ -634,7 +699,11 @@ We should make/use a new json file to avoid clutter so lets make a new one for o
 Like the spring twirl sprites before it, the frames should start with 0. Make sure there all called Goal_animes_Signslot(number).
 
 ![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/9.Mod%20compatibility/Animated%20signposts/1.jpg)
+
+### /* [Animated signposts] ends here */
  
+### /* [Mania inspired signposts] starts here */
+
 # Mania inspired signposts:
 
 This is the easiest one to add.
@@ -645,8 +714,10 @@ Lets go back to our Mod compatibility.json and add it
  
 ![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/9.Mod%20compatibility/Mania%20inspired%20signposts/1.jpg)
 
+### /* [Mania inspired signposts] ends here */
 
 
+### /* [Sonic 3 Complete level select] starts here */
 
 Sonic 3 Complete level select:
 
@@ -667,6 +738,12 @@ After that, we add our key in the Mod compatibility.json file
 
 ![](https://github.com/MarklyThomas/Secret-Repo/blob/main/Images/9.Mod%20compatibility/Post%20S3clevelselect.jpg)
  
+
+### /* [Sonic 3 Complete level select] ends here */
+
+
+### /* [Extra Save Slots] starts here */
+
 Extra Save Slots:
 And lastly we are adding compatibility with Extra save slots for our ES characters
 
@@ -686,9 +763,19 @@ Lets go back to our dataSel_105.json and add our keys like this.
  
 I highly suggest using the animation editor to set up your sprites for ESS properly.
 
+### /* [Extra Save Slots] ends here */
+
+
 Now your ES character is compatible with all the mods (that I know of) that are compatible with ES Mighty, Ray and Amy.
 
-### Extras (For those who want to go beyond just having your characters in the main game)
+
+### /* [Mod compatibility] ends here */
+
+### /* [Extras ] starts here */
+
+## Extras (For those who want to go beyond just having your characters in the main game)
+
+### /* [Title cards] starts here */
 
 ## Title cards:
 
@@ -719,6 +806,10 @@ You can put this code anywhere, preferably in your char(number).lemon file
 Now put this key titlecard_(number) I recommend putting the key in a new json file, simply have it be called titlecards.json
 
 ![](https://raw.githubusercontent.com/MarklyThomas/Secret-Repo/main/Images/10.Extras/Titlecard/1.webp)
+
+### /* [Title cards] ends here */
+
+### /* [Competition mode] starts here */
 
 ## Competition mode:
 
@@ -823,7 +914,11 @@ For these you will have to replace the number from slot_ as there based on templ
 Once again the animation editor is helpful to know the keys to certain sprites.
 
 
-Genesis accurate palette coloring.
+### /* [Competition mode] ends here */
+
+### /* [Genesis accurate palette coloring] starts here */
+
+Genesis accurate palette coloring:
 
 Here is a way on how to make you palette hardware accurate to the original Sonic 3 and Knuckles!
 You can do this method without GIMP but I am not aware on which software you can do it.
@@ -852,3 +947,8 @@ If you get a number that's in the middle of both, then you can decide on your ow
 For example, if the value in the R tab is 18. It's 18 away from 0 and 36, you can decide which one the number rounds.
 
 I would round up (36 in this case) if I'm trying to get a darker color. Or down (0 in this example), if I'm trying to get a lighter color.
+
+### /* [Genesis accurate palette coloring] ends here */
+
+
+### /* [Extras ] starts here */
